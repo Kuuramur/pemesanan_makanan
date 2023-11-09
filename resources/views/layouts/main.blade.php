@@ -4,23 +4,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">\
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
         integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
     @stack('css')
+    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
     <title>TESTING</title>
 </head>
 
 <body>
-    <!-- Navbar -->
-    @include('layouts.header')
+    <div class="wrapper">
+        <!-- Navbar -->
+        @include('layouts.header')
 
-    <!-- Sidebar Container -->
-    @include('layouts.sidebar')
+        <!-- Sidebar Container -->
+        @include('layouts.sidebar')
 
-    @yield('content')
+        <div class="content">
+            @yield('content')
+        </div>
+    </div>
 
     <footer class="main-footer text-center">
         Copyright &copy; {{ date('Y') }}
