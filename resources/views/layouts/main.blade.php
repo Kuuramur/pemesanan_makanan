@@ -15,14 +15,14 @@
 </head>
 
 <body>
-    <div class="wrapper">
+    <div class="d-flex">
         <!-- Navbar -->
         @include('layouts.header')
 
         <!-- Sidebar Container -->
         @include('layouts.sidebar')
 
-        <div class="content">
+        <div class="content pt-5 pl-5">
             @yield('content')
         </div>
     </div>
