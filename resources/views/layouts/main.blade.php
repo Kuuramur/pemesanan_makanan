@@ -15,16 +15,20 @@
 </head>
 
 <body>
-    <div class="d-flex">
+    <div class="container-fluid no-padding">
+        <div class="row">
+            <div class="col-lg-2 col-3 p-0 m-0">
+                <!-- Sidebar Container -->
+                @include('layouts.sidebar')
+            </div>
+            <div class="col-lg-10 col-9 p-0 m-0">
+                <div class="content pt-5 pl-4 pl-lg-5">
+                    @yield('content')
+                </div>
+            </div>
+        </div>
         <!-- Navbar -->
         @include('layouts.header')
-
-        <!-- Sidebar Container -->
-        @include('layouts.sidebar')
-
-        <div class="content pt-5 pl-5">
-            @yield('content')
-        </div>
     </div>
 
     <footer class="main-footer text-center">
