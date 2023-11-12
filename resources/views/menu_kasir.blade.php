@@ -12,7 +12,7 @@
                         <small class="item-info">Tersedia</small>
                     </div>
                     <div class="d-flex justify-content-end mt-5">
-                        <button class="content-btn" id="menuModal1" type="button" data-id="Meja 1 A" data-toggle="modal"
+                        <button class="content-btn" type="button" data-meja-id="Meja 1 A" data-toggle="modal"
                             data-target="#menuModal">Buat
                             Pesanan</button>
                     </div>
@@ -21,11 +21,13 @@
             <div class="col-6 col-xl-3 col-lg-4 p-0 m-0 mb-4">
                 <div class="content-item bg-white rounded-lg pt-4 px-4 pb-3 mx-2 mr-3">
                     <div class="d-flex justify-content-between px-1">
-                        <p class="item-text">Meja 1 B</p>
+                        <p class="item-text" id="meja-id">Meja 1 B</p>
                         <small class="item-info">Tersedia</small>
                     </div>
                     <div class="d-flex justify-content-end mt-5">
-                        <button class="content-btn">Buat Pesanan</button>
+                        <button class="content-btn" type="button" data-meja-id="Meja 1 B" data-toggle="modal"
+                            data-target="#menuModal">Buat
+                            Pesanan</button>
                     </div>
                 </div>
             </div>
@@ -43,55 +45,65 @@
             <div class="col-6 col-xl-3 col-lg-4 p-0 m-0 mb-4">
                 <div class="content-item bg-white rounded-lg pt-4 px-4 pb-3 mx-2 mr-3">
                     <div class="d-flex justify-content-between px-1">
-                        <p class="item-text">Meja 2 B</p>
+                        <p class="item-text" id="meja-id">Meja 2 B</p>
                         <small class="item-info">Tersedia</small>
                     </div>
                     <div class="d-flex justify-content-end mt-5">
-                        <button class="content-btn">Buat Pesanan</button>
+                        <button class="content-btn" type="button" data-meja-id="Meja 2 B" data-toggle="modal"
+                            data-target="#menuModal">Buat
+                            Pesanan</button>
                     </div>
                 </div>
             </div>
             <div class="col-6 col-xl-3 col-lg-4 p-0 m-0 mb-4">
                 <div class="content-item bg-white rounded-lg pt-4 px-4 pb-3 mx-2 mr-3">
                     <div class="d-flex justify-content-between px-1">
-                        <p class="item-text">Meja 3 A</p>
+                        <p class="item-text" id="meja-id">Meja 3 A</p>
                         <small class="item-info">Tersedia</small>
                     </div>
                     <div class="d-flex justify-content-end mt-5">
-                        <button class="content-btn">Buat Pesanan</button>
+                        <button class="content-btn" type="button" data-meja-id="Meja 3 A" data-toggle="modal"
+                            data-target="#menuModal">Buat
+                            Pesanan</button>
                     </div>
                 </div>
             </div>
             <div class="col-6 col-xl-3 col-lg-4 p-0 m-0 mb-4">
                 <div class="content-item bg-white rounded-lg pt-4 px-4 pb-3 mx-2 mr-3">
                     <div class="d-flex justify-content-between px-1">
-                        <p class="item-text">Meja 3 B</p>
+                        <p class="item-text" id="meja-id">Meja 3 B</p>
                         <small class="item-info">Tersedia</small>
                     </div>
                     <div class="d-flex justify-content-end mt-5">
-                        <button class="content-btn">Buat Pesanan</button>
+                        <button class="content-btn" type="button" data-meja-id="Meja 3 B" data-toggle="modal"
+                            data-target="#menuModal">Buat
+                            Pesanan</button>
                     </div>
                 </div>
             </div>
             <div class="col-6 col-xl-3 col-lg-4 p-0 m-0 mb-4">
                 <div class="content-item bg-white rounded-lg pt-4 px-4 pb-3 mx-2 mr-3">
                     <div class="d-flex justify-content-between px-1">
-                        <p class="item-text">Meja 4 A</p>
+                        <p class="item-text" id="meja-id">Meja 4 A</p>
                         <small class="item-info">Tersedia</small>
                     </div>
                     <div class="d-flex justify-content-end mt-5">
-                        <button class="content-btn">Buat Pesanan</button>
+                        <button class="content-btn" type="button" data-meja-id="Meja 4 A" data-toggle="modal"
+                            data-target="#menuModal">Buat
+                            Pesanan</button>
                     </div>
                 </div>
             </div>
             <div class="col-6 col-xl-3 col-lg-4 p-0 m-0 mb-4">
                 <div class="content-item bg-white rounded-lg pt-4 px-4 pb-3 mx-2 mr-3">
                     <div class="d-flex justify-content-between px-1">
-                        <p class="item-text">Meja 4 B</p>
+                        <p class="item-text" id="meja-id">Meja 4 B</p>
                         <small class="item-info">Tersedia</small>
                     </div>
                     <div class="d-flex justify-content-end mt-5">
-                        <button class="content-btn">Buat Pesanan</button>
+                        <button class="content-btn" type="button" data-meja-id="Meja 4 B" data-toggle="modal"
+                            data-target="#menuModal">Buat
+                            Pesanan</button>
                     </div>
                 </div>
             </div>
@@ -149,7 +161,8 @@
                             <div class="container-fluid no-padding">
                                 <div class="row">
                                     <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3" data-menu-id="IndomieGorengSpecial">
+                                        <div class="card py-3 px-4 px-md-3" data-menu-id="IndomieGorengSpecial"
+                                            id="data-card">
                                             <div class="d-flex flex-row justify-content-around">
                                                 <div class="img">
                                                     <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
@@ -164,7 +177,7 @@
                                                     <h5>IDR 12.000</h5>
                                                 </div>
                                             </div>
-                                            <div class="d-flex flex-column btn-tambah mt-auto">
+                                            <div class="d-flex flex-column btn-tambah-IndomieGorengSpecial mt-auto">
                                                 <div class="ml-auto">
                                                     <button class="content-add pb-1 pt-1 px-3"
                                                         data-menu-nama="Indomie Goreng Special"
@@ -172,7 +185,8 @@
                                                         id="buttonTambahmenuId">Tambah</button>
                                                 </div>
                                             </div>
-                                            <div class="d-flex flex-row btn-catatan" style="display:none !important;">
+                                            <div class="d-flex flex-row btn-catatan-IndomieGorengSpecial mt-auto"
+                                                style="display:none !important;">
                                                 <div>
                                                     <button class="content-add pb-1 pt-1 px-3">Catatan</button>
                                                 </div>
@@ -187,7 +201,7 @@
                                         </div>
                                     </div>
                                     <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3" data-menu-id="IndomieGoreng">
+                                        <div class="card py-3 px-4 px-md-3" data-menu-id="IndomieGoreng" id="data-card">
                                             <div class="d-flex flex-row justify-content-around">
                                                 <div class="img">
                                                     <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
@@ -201,14 +215,15 @@
                                                     <h5>IDR 8.000</h5>
                                                 </div>
                                             </div>
-                                            <div class="d-flex flex-column btn-tambah mt-auto">
+                                            <div class="d-flex flex-column btn-tambah-IndomieGoreng mt-auto">
                                                 <div class="ml-auto">
                                                     <button class="content-add pb-1 pt-1 px-3"
                                                         data-menu-nama="Indomie Goreng" data-menu-harga="IDR 8.000"
                                                         id="buttonTambahmenuId">Tambah</button>
                                                 </div>
                                             </div>
-                                            <div class="d-flex flex-row btn-catatan" style="display:none !important;">
+                                            <div class="d-flex flex-row btn-catatan-IndomieGoreng mt-auto"
+                                                style="display:none !important;">
                                                 <div>
                                                     <button class="content-add pb-1 pt-1 px-3">Catatan</button>
                                                 </div>
@@ -223,7 +238,8 @@
                                         </div>
                                     </div>
                                     <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3" data-menu-id="IndomieSotoSpecial">
+                                        <div class="card py-3 px-4 px-md-3" data-menu-id="IndomieSotoSpecial"
+                                            id="data-card">
                                             <div class="d-flex flex-row justify-content-around">
                                                 <div class="img">
                                                     <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
@@ -238,14 +254,16 @@
                                                     <h5>IDR 10.000</h5>
                                                 </div>
                                             </div>
-                                            <div class="d-flex flex-column btn-tambah mt-auto">
+                                            <div class="d-flex flex-column btn-tambah-IndomieSotoSpecial mt-auto"
+                                                id="btn-tambah-IndomieSotoSpecial">
                                                 <div class="ml-auto">
                                                     <button class="content-add pb-1 pt-1 px-3"
                                                         data-menu-nama="Indomie Soto Special" data-menu-harga="IDR 10.000"
                                                         id="buttonTambahmenuId">Tambah</button>
                                                 </div>
                                             </div>
-                                            <div class="d-flex flex-row btn-catatan" style="display:none !important;">
+                                            <div class="d-flex flex-row btn-catatan-IndomieSotoSpecial mt-auto"
+                                                style="display:none !important;">
                                                 <div>
                                                     <button class="content-add pb-1 pt-1 px-3">Catatan</button>
                                                 </div>
@@ -260,7 +278,7 @@
                                         </div>
                                     </div>
                                     <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3" data-menu-id="IndomieSoto">
+                                        <div class="card py-3 px-4 px-md-3" data-menu-id="IndomieSoto" id="data-card">
                                             <div class="d-flex flex-row justify-content-around">
                                                 <div class="img">
                                                     <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
@@ -274,21 +292,23 @@
                                                     <h5>IDR 7.000</h5>
                                                 </div>
                                             </div>
-                                            <div class="d-flex flex-column btn-tambah mt-auto">
+                                            <div class="d-flex flex-column btn-tambah-IndomieSoto mt-auto"
+                                                id="btn-tambah-IndomieSoto">
                                                 <div class="ml-auto">
                                                     <button class="content-add pb-1 pt-1 px-3"
                                                         data-menu-nama="Indomie Soto" data-menu-harga="IDR 7.000"
                                                         id="buttonTambahmenuId">Tambah</button>
                                                 </div>
                                             </div>
-                                            <div class="d-flex flex-row btn-catatan" style="display:none !important;">
+                                            <div class="d-flex flex-row btn-catatan-IndomieSoto mt-auto"
+                                                style="display:none !important;">
                                                 <div>
                                                     <button class="content-add pb-1 pt-1 px-3">Catatan</button>
                                                 </div>
                                                 <div class="ml-auto">
                                                     <button class="content-add pb-1 pt-1 px-2">
                                                         <i class="fas fa-minus"></i>
-                                                        <small class="mx-2">2</small>
+                                                        <small class="mx-2" id="qty-IndomieSoto"></small>
                                                         <i class="fas fa-plus"></i>
                                                     </button>
                                                 </div>
@@ -359,7 +379,6 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Tambahkan elemen berikut di tempat yang sesuai dalam halaman Anda -->
                     <div class="total-pesanan d-flex justify-content-center mb-2 pt-5 mr-3">
                         <button class="px-5 py-2" id="total-pesanan" style="display:none;">
                             <p class="mt-1 mx-5 mb-1" id="total-item">1 ITEM : 12.000</p>
@@ -376,22 +395,56 @@
         // autofocus saat modal dibuka
         $('body').on('shown.bs.modal', '#menuModal', function() {
             $('input:visible:enabled:first', this).focus();
-            var myBookId = $(this).data('id');
-            $("#meja").val(myBookId);
-        })
+            var mejaId = $(this).data('meja-id');
+            $("#meja").val("Meja : " + mejaId);
+            toggleTotalItemButton();
+            loadPesanan();
+        });
 
-        // set nama meja pada content modal
-        $("#menuModal1").click(function() {
-            var id = $(this).data('id');
-            console.log(id);
-            var str = "Meja : " + id
-            $("#meja").html(str);
+        let mejaId;
+
+        // Set nama meja pada modal saat tombol Card diklik
+        function loadMeja() {
+            $(".content-btn").click(function() {
+                mejaId = $(this).data('meja-id');
+                console.log(mejaId);
+                $("#meja").html("Meja : " + mejaId);
+            });
+        }
+
+        // Fungsi untuk melakukan pencarian menu berdasarkan nama
+        function cariMenu() {
+            const inputSearch = document.querySelector('.modal-search');
+            const filter = inputSearch.value.toUpperCase();
+            const menuItems = document.querySelectorAll('.label-content h5');
+            console.log(menuItems);
+            menuItems.forEach(function(item) {
+                const textValue = item.innerHTML;
+                const parentCard = item.closest('.col-6');
+
+                if (textValue.toUpperCase().indexOf(filter) > -1) {
+                    // Tampilkan card jika nama menu sesuai dengan kriteria pencarian
+                    parentCard.style.display = "";
+                } else {
+                    // Sembunyikan card jika nama menu tidak sesuai dengan kriteria pencarian
+                    parentCard.style.display = "none";
+                }
+            });
+        }
+
+        // Event listener untuk input search
+        document.addEventListener("input", function(event) {
+            if (event.target.classList.contains("modal-search")) {
+                cariMenu();
+            }
         });
 
         // section menu
         document.addEventListener("DOMContentLoaded", function() {
             const modalMenuItems = document.querySelectorAll(".modal-menu-item");
             const menuSection = document.querySelectorAll(".menu-section");
+
+            loadMeja();
 
             modalMenuItems.forEach((menuItem) => {
                 menuItem.addEventListener("click", function(event) {
@@ -435,24 +488,29 @@
 
         // Fungsi untuk memuat pesanan dari localStorage
         function loadPesanan() {
-            const pesananString = localStorage.getItem('pesanan');
+            console.log(mejaId);
+            let namaMeja = mejaId.replace("Meja : ", "");
+            let pesananString = localStorage.getItem(`pesanan_${namaMeja}`);
+
+            console.log(pesananString);
             if (pesananString) {
                 pesanan = JSON.parse(pesananString);
                 updatePesananInfo();
+                toggleTotalItemButton();
+            } else {
+                pesanan = {};
                 toggleTotalItemButton();
             }
         }
 
         // Fungsi untuk menyimpan pesanan ke localStorage
         function savePesanan() {
-            localStorage.setItem('pesanan', JSON.stringify(pesanan));
+            const namaMeja = $("#meja").text().replace("Meja : ", "");
+
+            // Menggunakan namaMeja sebagai kunci penyimpanan
+            localStorage.setItem(`pesanan_${namaMeja}`, JSON.stringify(pesanan));
             toggleTotalItemButton();
         }
-
-        // Memuat pesanan saat halaman dimuat
-        document.addEventListener("DOMContentLoaded", function() {
-            loadPesanan();
-        });
 
         // Fungsi untuk memperbarui informasi pesanan
         function updatePesananInfo() {
@@ -476,28 +534,30 @@
             savePesanan();
         }
 
+
         // Fungsi untuk menambahkan menu ke pesanan
-        function tambahMenu(menuId, menuNama, menuHarga, pemesan, meja) {
+        function tambahMenu(menuId, menuNama, menuHarga, pemesan) {
+            console.log(mejaId);
             // Mengecek apakah pesanan untuk meja tersebut sudah ada
-            if (!pesanan[meja]) {
+            if (!pesanan[mejaId]) {
                 // Jika belum, inisialisasi pesanan dengan format yang diinginkan
-                pesanan[meja] = {
+                pesanan[mejaId] = {
                     pemesan: pemesan,
                     menu: {}
                 };
             }
 
             // Mengecek apakah menu sudah ada di pesanan untuk meja tersebut
-            if (!pesanan[meja].menu[menuId]) {
+            if (!pesanan[mejaId].menu[menuId]) {
                 // Jika belum, inisialisasi menu dengan format yang diinginkan
-                pesanan[meja].menu[menuId] = {
+                pesanan[mejaId].menu[menuId] = {
                     nama: menuNama,
                     harga: menuHarga,
                     jumlah: 1
                 };
             } else {
                 // Jika sudah ada, tingkatkan jumlahnya
-                pesanan[meja].menu[menuId].jumlah += 1;
+                pesanan[mejaId].menu[menuId].jumlah += 1;
             }
 
             // Perbarui informasi pesanan
@@ -505,14 +565,14 @@
         }
 
         // Fungsi untuk mengurangkan jumlah menu dalam pesanan
-        function kurangMenu(id) {
+        function kurangMenu(menuId, mejaId) {
             // Mengecek apakah menu sudah ada di pesanan
-            if (pesanan[id].menu.menuId == id) {
-                pesanan[id].menu.jumlah -= 1;
+            if (pesanan[mejaId].menu[menuId]) {
+                pesanan[mejaId].menu[menuId].jumlah -= 1;
 
                 // Hapus menu jika jumlahnya kurang dari atau sama dengan 0
-                if (pesanan[id].menu.jumlah <= 0) {
-                    delete pesanan[id];
+                if (pesanan[mejaId].menu[menuId].jumlah <= 0) {
+                    delete pesanan[mejaId].menu[menuId];
                 }
             }
 
@@ -526,26 +586,20 @@
                 const menuCard = event.target.closest('.card');
                 const menuId = menuCard.getAttribute('data-menu-id');
                 const menuNama = menuCard.querySelector('.label-content h5').innerText;
-                const menuHargaString = menuCard.querySelector('.harga h5').innerText.replace('IDR ', '')
-                    .replace(
-                        '.', '');
+                const menuHargaString = menuCard.querySelector('.harga h5').innerText.replace('IDR ', '').replace(
+                    '.', '');
                 const namaPemesan = document.querySelector('.modal-input').value;
-                const namaMeja = document.getElementById('meja-id').innerText;
                 const menuHarga = parseInt(menuHargaString);
 
                 // Panggil fungsi tambahMenu
-                tambahMenu(menuId, menuNama, menuHarga, namaPemesan, namaMeja);
-            }
-        });
-
-        // Event listener untuk button kurang
-        document.addEventListener("click", function(event) {
-            if (event.target.classList.contains("content-add") && event.target.innerHTML.includes("Minus")) {
+                tambahMenu(menuId, menuNama, menuHarga, namaPemesan);
+            } else if (event.target.classList.contains("content-add") && event.target.innerHTML.includes("Minus")) {
                 const menuCard = event.target.closest('.card');
                 const menuId = menuCard.getAttribute('data-menu-id');
+                const namaMeja = document.getElementById('meja-id').innerText;
 
                 // Panggil fungsi kurangMenu
-                kurangMenu(menuId);
+                kurangMenu(menuId, namaMeja);
             }
         });
     </script>
