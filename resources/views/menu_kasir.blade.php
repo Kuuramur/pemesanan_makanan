@@ -1,5 +1,9 @@
 @extends('layouts.main')
 
+@push('css')
+    <link rel="stylesheet" href="{{ asset('css/menu_kasir.css') }}">
+@endpush
+
 @section('content')
     <p class="pb-5">Daftar Meja</p>
 
@@ -110,7 +114,7 @@
         </div>
     </div>
 
-    <!-- Modal -->
+    <!-- Menu Modal -->
     <div class="modal fade" id="menuModal" tabindex="-1" aria-hidden="true">
         <div class="modal-dialog modal-xl">
             <div class="modal-content">
@@ -380,10 +384,22 @@
                         </div>
                     </div>
                     <div class="total-pesanan d-flex justify-content-center mb-2 pt-5 mr-3">
-                        <button class="px-5 py-2" id="total-pesanan" style="display:none;">
-                            <p class="mt-1 mx-5 mb-1" id="total-item">1 ITEM : 12.000</p>
+                        <button class="px-5 py-2" id="total-pesanan" style="display:none;" type="button"
+                            data-meja-id="Meja 4 B" data-toggle="modal" data-target="#methodModal">
+                            <p class="mt-1 mx-5 mb-1" id="total-item"></p>
                         </button>
                     </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    {{-- Method Pembayaran Modal --}}
+    <div class="modal fade" id="methodModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-body">
+                    Tanggal
                 </div>
             </div>
         </div>
