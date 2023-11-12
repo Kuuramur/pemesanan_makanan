@@ -115,8 +115,8 @@
     </div>
 
     <!-- Menu Modal -->
-    <div class="modal fade" id="menuModal" tabindex="-1" aria-hidden="true">
-        <div class="modal-dialog modal-xl">
+    <div class="modal fade" id="menuModal" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-xl" role="document">
             <div class="modal-content">
                 <div class="modal-body">
                     <div class="container-fluid">
@@ -395,11 +395,61 @@
     </div>
 
     {{-- Method Pembayaran Modal --}}
-    <div class="modal fade" id="methodModal" tabindex="-1">
-        <div class="modal-dialog modal-lg">
+    <div class="modal fade" id="methodModal" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
             <div class="modal-content">
-                <div class="modal-body">
-                    Tanggal
+                <div class="modal-body d-flex flex-column">
+                    <div class="d-flex px-5 pt-5">
+                        <div class="left-side">
+                            <div class="info">
+                                <p class="mb-1">Tanggal</p>
+                                <b id="tgl">11/7/2023</b>
+                            </div>
+                        </div>
+                        <div class="right-side ml-auto">
+                            <div class="pemesan">
+                                <p class="mb-1">Nama</p>
+                                <b id="pemesan">Suparto</b>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="d-flex px-5 pt-4">
+                        <div class="left-side">
+                            <div class="info">
+                                <p class="mb-1">Jam Pemesanan</p>
+                                <b id="time">11:45 WIB</b>
+                            </div>
+                        </div>
+                        <div class="right-side ml-auto">
+                            <div class="pemesan">
+                                <p class="mb-1">Nomor Meja</p>
+                                <b id="mejaPesanan">1 B</b>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pl-5 pr-4 pt-4">
+                        <div class="label-co">
+                            <b>Rincian Pemesanan</b>
+                        </div>
+                        <div class="co">
+                            <div class="pesanan">
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-end pr-3">
+                            <p class="mt-3 mb-0 harga-total"></p>
+                        </div>
+                    </div>
+                    <div class="pt-4 mt-auto mb-2">
+                        <div class="d-flex justify-content-center label-pilih-metode pt-2">
+                            <p>Pilih Metode Pembayaran</p>
+                        </div>
+                        <div class="d-flex justify-content-center pilih-metode">
+                            <button class="mx-4"><img src="{{ asset('images/money.png') }}"
+                                    class="py-3">Tunai</button>
+                            <button class="mx-4"><img src="{{ asset('images/mobile-pay.png') }}"
+                                    class="py-3">Cashless</button>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -408,7 +458,7 @@
 
 @push('js')
     <script defer>
-        // autofocus saat modal dibuka
+        // autofocus saat modal menu dibuka
         $('body').on('shown.bs.modal', '#menuModal', function() {
             $('input:visible:enabled:first', this).focus();
             var mejaId = $(this).data('meja-id');
@@ -418,6 +468,45 @@
         });
 
         let mejaId;
+
+        // modal Method
+        $('body').on('shown.bs.modal', '#methodModal', function() {
+            let date = new Date();
+            document.querySelector('#tgl').innerHTML = date.getDate() + '/' + date.getMonth() + '/' + date
+                .getFullYear();
+            document.querySelector('#time').innerHTML = date.getHours() + ' : ' + date.getMinutes();
+            document.querySelector('#mejaPesanan').innerHTML = mejaId.replace("Meja ", "");
+            tampilkanInformasiPesananTersimpan()
+        });
+
+        // Fungsi untuk menampilkan informasi pesanan yang sudah tersimpan
+        function tampilkanInformasiPesananTersimpan() {
+
+            // Mengecek apakah pesanan untuk meja tersebut sudah ada
+            if (pesanan[mejaId]) {
+                // Menampilkan informasi pesanan
+                let pesananTersimpan = document.querySelector('.pesanan');
+                let hargaTotal = document.querySelector('.harga-total');
+                let pemesan = document.querySelector('#pemesan');
+
+                pemesan.innerHTML = pesanan[mejaId].pemesan;
+
+                pesananTersimpan.innerHTML = "";
+
+                let totalHarga = 0;
+                // Menampilkan detail menu
+                for (const menuId in pesanan[mejaId].menu) {
+                    const menu = pesanan[mejaId].menu[menuId];
+                    let harga = parseInt(menu.harga);
+                    pesananTersimpan.innerHTML += `<div class='d-flex justify-content-between'>
+                                <p class='mt-3 mb-0 menu-pesanan'>${menu.jumlah}x ${menu.nama}</p>
+                                <p class='mt-3 mb-0 harga-pesanan'>IDR ${harga}</p>
+                            </div>`;
+                    totalHarga = totalHarga + harga;
+                    hargaTotal.innerHTML = "Total : " + totalHarga;
+                }
+            }
+        }
 
         // Set nama meja pada modal saat tombol Card diklik
         function loadMeja() {

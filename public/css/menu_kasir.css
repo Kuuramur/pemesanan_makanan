@@ -270,8 +270,108 @@ input[type="search"]::placeholder {
     line-height: 16px; /* 114.286% */
 }
 
+#menuModal.modal-backdrop.show {
+    opacity: 0.5;
+}
+
+#methodModal {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.co {
+    overflow-y: auto;
+    max-height: 30vh;
+}
+
+.info > p,
+.pemesan > p {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px; /* 100% */
+}
+
+.right-side,
+.pemesan,
+.pemesan > b {
+    text-align: right;
+}
+
+.info > b,
+.pemesan > b {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.label-co > b {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.menu-pesanan {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.harga-pesanan {
+    color: #000;
+    text-align: right;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.harga-total {
+    color: #000;
+    text-align: right;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.label-pilih-metode {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.pilih-metode > button {
+    border: none;
+    display: flex;
+    width: 208px;
+    height: 67px;
+    padding: 0px 60px;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #eaeaea;
+}
+
 @media (min-width: 576px) {
-    .modal-dialog {
+    #menuModal > .modal-dialog {
         max-width: 80%;
     }
 }
