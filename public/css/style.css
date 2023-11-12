@@ -311,9 +311,29 @@ input[type="search"]::placeholder {
     line-height: 16px; /* 200% */
 }
 
-.content-add:hover {
+.content-add:hover,
+.content-add:hover > small {
     background: #0b672e;
     color: #fff;
+}
+
+.content-add > i {
+    padding: 2px 4px;
+    border-radius: 10px;
+}
+
+.content-add > i:hover {
+    background: white;
+    color: #0b672e;
+}
+
+.content-add > small {
+    color: #0b672e;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px; /* 160% */
 }
 
 .total-pesanan {

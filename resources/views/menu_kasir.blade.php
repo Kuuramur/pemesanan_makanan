@@ -149,7 +149,7 @@
                             <div class="container-fluid no-padding">
                                 <div class="row">
                                     <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3">
+                                        <div class="card py-3 px-4 px-md-3" data-menu-id="IndomieGorengSpecial">
                                             <div class="d-flex flex-row justify-content-around">
                                                 <div class="img">
                                                     <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
@@ -164,193 +164,133 @@
                                                     <h5>IDR 12.000</h5>
                                                 </div>
                                             </div>
-                                            <div class="d-flex flex-column">
+                                            <div class="d-flex flex-column btn-tambah mt-auto">
                                                 <div class="ml-auto">
-                                                    <button class="content-add pb-1 pt-1 px-3">Tambah</button>
+                                                    <button class="content-add pb-1 pt-1 px-3"
+                                                        data-menu-nama="Indomie Goreng Special"
+                                                        data-menu-harga="IDR 12.000"
+                                                        id="buttonTambahmenuId">Tambah</button>
+                                                </div>
+                                            </div>
+                                            <div class="d-flex flex-row btn-catatan" style="display:none !important;">
+                                                <div>
+                                                    <button class="content-add pb-1 pt-1 px-3">Catatan</button>
+                                                </div>
+                                                <div class="ml-auto">
+                                                    <button class="content-add pb-1 pt-1 px-2">
+                                                        <i class="fas fa-minus"></i>
+                                                        <small class="mx-2">2</small>
+                                                        <i class="fas fa-plus"></i>
+                                                    </button>
                                                 </div>
                                             </div>
                                         </div>
                                     </div>
                                     <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3">
+                                        <div class="card py-3 px-4 px-md-3" data-menu-id="IndomieGoreng">
                                             <div class="d-flex flex-row justify-content-around">
                                                 <div class="img">
                                                     <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
                                                         alt="" srcset="">
                                                 </div>
                                                 <div class="label-content pl-3 pl-md-2">
-                                                    <h5>Indomie Goreng Special</h5>
-                                                    <p>Indomie Goreng dengan toping bawang goreng, sosis, bakso dan
-                                                        telur</p>
+                                                    <h5>Indomie Goreng</h5>
+                                                    <p>Indomie Goreng dengan toping bawang goreng</p>
                                                 </div>
                                                 <div class="harga">
-                                                    <h5>IDR 12.000</h5>
+                                                    <h5>IDR 8.000</h5>
                                                 </div>
                                             </div>
-                                            <div class="d-flex flex-column">
+                                            <div class="d-flex flex-column btn-tambah mt-auto">
                                                 <div class="ml-auto">
-                                                    <button class="content-add pb-1 pt-1 px-3">Tambah</button>
+                                                    <button class="content-add pb-1 pt-1 px-3"
+                                                        data-menu-nama="Indomie Goreng" data-menu-harga="IDR 8.000"
+                                                        id="buttonTambahmenuId">Tambah</button>
+                                                </div>
+                                            </div>
+                                            <div class="d-flex flex-row btn-catatan" style="display:none !important;">
+                                                <div>
+                                                    <button class="content-add pb-1 pt-1 px-3">Catatan</button>
+                                                </div>
+                                                <div class="ml-auto">
+                                                    <button class="content-add pb-1 pt-1 px-2">
+                                                        <i class="fas fa-minus"></i>
+                                                        <small class="mx-2">2</small>
+                                                        <i class="fas fa-plus"></i>
+                                                    </button>
                                                 </div>
                                             </div>
                                         </div>
                                     </div>
                                     <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3">
+                                        <div class="card py-3 px-4 px-md-3" data-menu-id="IndomieSotoSpecial">
                                             <div class="d-flex flex-row justify-content-around">
                                                 <div class="img">
                                                     <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
                                                         alt="" srcset="">
                                                 </div>
                                                 <div class="label-content pl-3 pl-md-2">
-                                                    <h5>Indomie Goreng Special</h5>
-                                                    <p>Indomie Goreng dengan toping bawang goreng, sosis, bakso dan
+                                                    <h5>Indomie Soto Special</h5>
+                                                    <p>Indomie Soto dengan toping bawang goreng, sosis, bakso dan
                                                         telur</p>
                                                 </div>
                                                 <div class="harga">
-                                                    <h5>IDR 12.000</h5>
+                                                    <h5>IDR 10.000</h5>
                                                 </div>
                                             </div>
-                                            <div class="d-flex flex-column">
+                                            <div class="d-flex flex-column btn-tambah mt-auto">
                                                 <div class="ml-auto">
-                                                    <button class="content-add pb-1 pt-1 px-3">Tambah</button>
+                                                    <button class="content-add pb-1 pt-1 px-3"
+                                                        data-menu-nama="Indomie Soto Special" data-menu-harga="IDR 10.000"
+                                                        id="buttonTambahmenuId">Tambah</button>
+                                                </div>
+                                            </div>
+                                            <div class="d-flex flex-row btn-catatan" style="display:none !important;">
+                                                <div>
+                                                    <button class="content-add pb-1 pt-1 px-3">Catatan</button>
+                                                </div>
+                                                <div class="ml-auto">
+                                                    <button class="content-add pb-1 pt-1 px-2">
+                                                        <i class="fas fa-minus"></i>
+                                                        <small class="mx-2">2</small>
+                                                        <i class="fas fa-plus"></i>
+                                                    </button>
                                                 </div>
                                             </div>
                                         </div>
                                     </div>
                                     <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3">
+                                        <div class="card py-3 px-4 px-md-3" data-menu-id="IndomieSoto">
                                             <div class="d-flex flex-row justify-content-around">
                                                 <div class="img">
                                                     <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
                                                         alt="" srcset="">
                                                 </div>
                                                 <div class="label-content pl-3 pl-md-2">
-                                                    <h5>Indomie Goreng Special</h5>
-                                                    <p>Indomie Goreng dengan toping bawang goreng, sosis, bakso dan
-                                                        telur</p>
+                                                    <h5>Indomie Soto</h5>
+                                                    <p>Indomie Soto dengan toping telur</p>
                                                 </div>
                                                 <div class="harga">
-                                                    <h5>IDR 12.000</h5>
+                                                    <h5>IDR 7.000</h5>
                                                 </div>
                                             </div>
-                                            <div class="d-flex flex-column">
+                                            <div class="d-flex flex-column btn-tambah mt-auto">
                                                 <div class="ml-auto">
-                                                    <button class="content-add pb-1 pt-1 px-3">Tambah</button>
+                                                    <button class="content-add pb-1 pt-1 px-3"
+                                                        data-menu-nama="Indomie Soto" data-menu-harga="IDR 7.000"
+                                                        id="buttonTambahmenuId">Tambah</button>
                                                 </div>
                                             </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3">
-                                            <div class="d-flex flex-row justify-content-around">
-                                                <div class="img">
-                                                    <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
-                                                        alt="" srcset="">
+                                            <div class="d-flex flex-row btn-catatan" style="display:none !important;">
+                                                <div>
+                                                    <button class="content-add pb-1 pt-1 px-3">Catatan</button>
                                                 </div>
-                                                <div class="label-content pl-3 pl-md-2">
-                                                    <h5>Indomie Goreng Special</h5>
-                                                    <p>Indomie Goreng dengan toping bawang goreng, sosis, bakso dan
-                                                        telur</p>
-                                                </div>
-                                                <div class="harga">
-                                                    <h5>IDR 12.000</h5>
-                                                </div>
-                                            </div>
-                                            <div class="d-flex flex-column">
                                                 <div class="ml-auto">
-                                                    <button class="content-add pb-1 pt-1 px-3">Tambah</button>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3">
-                                            <div class="d-flex flex-row justify-content-around">
-                                                <div class="img">
-                                                    <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
-                                                        alt="" srcset="">
-                                                </div>
-                                                <div class="label-content pl-3 pl-md-2">
-                                                    <h5>Indomie Goreng Special</h5>
-                                                    <p>Indomie Goreng dengan toping bawang goreng, sosis, bakso dan
-                                                        telur</p>
-                                                </div>
-                                                <div class="harga">
-                                                    <h5>IDR 12.000</h5>
-                                                </div>
-                                            </div>
-                                            <div class="d-flex flex-column">
-                                                <div class="ml-auto">
-                                                    <button class="content-add pb-1 pt-1 px-3">Tambah</button>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3">
-                                            <div class="d-flex flex-row justify-content-around">
-                                                <div class="img">
-                                                    <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
-                                                        alt="" srcset="">
-                                                </div>
-                                                <div class="label-content pl-3 pl-md-2">
-                                                    <h5>Indomie Goreng Special</h5>
-                                                    <p>Indomie Goreng dengan toping bawang goreng, sosis, bakso dan
-                                                        telur</p>
-                                                </div>
-                                                <div class="harga">
-                                                    <h5>IDR 12.000</h5>
-                                                </div>
-                                            </div>
-                                            <div class="d-flex flex-column">
-                                                <div class="ml-auto">
-                                                    <button class="content-add pb-1 pt-1 px-3">Tambah</button>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3">
-                                            <div class="d-flex flex-row justify-content-around">
-                                                <div class="img">
-                                                    <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
-                                                        alt="" srcset="">
-                                                </div>
-                                                <div class="label-content pl-3 pl-md-2">
-                                                    <h5>Indomie Goreng Special</h5>
-                                                    <p>Indomie Goreng dengan toping bawang goreng, sosis, bakso dan
-                                                        telur</p>
-                                                </div>
-                                                <div class="harga">
-                                                    <h5>IDR 12.000</h5>
-                                                </div>
-                                            </div>
-                                            <div class="d-flex flex-column">
-                                                <div class="ml-auto">
-                                                    <button class="content-add pb-1 pt-1 px-3">Tambah</button>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3">
-                                            <div class="d-flex flex-row justify-content-around">
-                                                <div class="img">
-                                                    <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
-                                                        alt="" srcset="">
-                                                </div>
-                                                <div class="label-content pl-3 pl-md-2">
-                                                    <h5>Indomie Goreng Special</h5>
-                                                    <p>Indomie Goreng dengan toping bawang goreng, sosis, bakso dan
-                                                        telur</p>
-                                                </div>
-                                                <div class="harga">
-                                                    <h5>IDR 12.000</h5>
-                                                </div>
-                                            </div>
-                                            <div class="d-flex flex-column">
-                                                <div class="ml-auto">
-                                                    <button class="content-add pb-1 pt-1 px-3">Tambah</button>
+                                                    <button class="content-add pb-1 pt-1 px-2">
+                                                        <i class="fas fa-minus"></i>
+                                                        <small class="mx-2">2</small>
+                                                        <i class="fas fa-plus"></i>
+                                                    </button>
                                                 </div>
                                             </div>
                                         </div>
@@ -362,75 +302,6 @@
                             <h3 class="py-2 pl-2">POP ICE</h3>
                             <div class="container-fluid no-padding">
                                 <div class="row">
-                                    <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3">
-                                            <div class="d-flex flex-row justify-content-around">
-                                                <div class="img">
-                                                    <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
-                                                        alt="" srcset="">
-                                                </div>
-                                                <div class="label-content pl-3 pl-md-2">
-                                                    <h5>Indomie Goreng Special</h5>
-                                                    <p>Indomie Goreng dengan toping bawang goreng, sosis, bakso dan
-                                                        telur</p>
-                                                </div>
-                                                <div class="harga">
-                                                    <h5>IDR 12.000</h5>
-                                                </div>
-                                            </div>
-                                            <div class="d-flex flex-column">
-                                                <div class="ml-auto">
-                                                    <button class="content-add pb-1 pt-1 px-3">Tambah</button>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3">
-                                            <div class="d-flex flex-row justify-content-around">
-                                                <div class="img">
-                                                    <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
-                                                        alt="" srcset="">
-                                                </div>
-                                                <div class="label-content pl-3 pl-md-2">
-                                                    <h5>Indomie Goreng Special</h5>
-                                                    <p>Indomie Goreng dengan toping bawang goreng, sosis, bakso dan
-                                                        telur</p>
-                                                </div>
-                                                <div class="harga">
-                                                    <h5>IDR 12.000</h5>
-                                                </div>
-                                            </div>
-                                            <div class="d-flex flex-column">
-                                                <div class="ml-auto">
-                                                    <button class="content-add pb-1 pt-1 px-3">Tambah</button>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3">
-                                            <div class="d-flex flex-row justify-content-around">
-                                                <div class="img">
-                                                    <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
-                                                        alt="" srcset="">
-                                                </div>
-                                                <div class="label-content pl-3 pl-md-2">
-                                                    <h5>Indomie Goreng Special</h5>
-                                                    <p>Indomie Goreng dengan toping bawang goreng, sosis, bakso dan
-                                                        telur</p>
-                                                </div>
-                                                <div class="harga">
-                                                    <h5>IDR 12.000</h5>
-                                                </div>
-                                            </div>
-                                            <div class="d-flex flex-column">
-                                                <div class="ml-auto">
-                                                    <button class="content-add pb-1 pt-1 px-3">Tambah</button>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
                                     <div class="col-6 col-xl-3 p-2">
                                         <div class="card py-3 px-4 px-md-3">
                                             <div class="d-flex flex-row justify-content-around">
@@ -484,83 +355,14 @@
                                             </div>
                                         </div>
                                     </div>
-                                    <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3">
-                                            <div class="d-flex flex-row justify-content-around">
-                                                <div class="img">
-                                                    <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
-                                                        alt="" srcset="">
-                                                </div>
-                                                <div class="label-content pl-3 pl-md-2">
-                                                    <h5>Indomie Goreng Special</h5>
-                                                    <p>Indomie Goreng dengan toping bawang goreng, sosis, bakso dan
-                                                        telur</p>
-                                                </div>
-                                                <div class="harga">
-                                                    <h5>IDR 12.000</h5>
-                                                </div>
-                                            </div>
-                                            <div class="d-flex flex-column">
-                                                <div class="ml-auto">
-                                                    <button class="content-add pb-1 pt-1 px-3">Tambah</button>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3">
-                                            <div class="d-flex flex-row justify-content-around">
-                                                <div class="img">
-                                                    <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
-                                                        alt="" srcset="">
-                                                </div>
-                                                <div class="label-content pl-3 pl-md-2">
-                                                    <h5>Indomie Goreng Special</h5>
-                                                    <p>Indomie Goreng dengan toping bawang goreng, sosis, bakso dan
-                                                        telur</p>
-                                                </div>
-                                                <div class="harga">
-                                                    <h5>IDR 12.000</h5>
-                                                </div>
-                                            </div>
-                                            <div class="d-flex flex-column">
-                                                <div class="ml-auto">
-                                                    <button class="content-add pb-1 pt-1 px-3">Tambah</button>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-6 col-xl-3 p-2">
-                                        <div class="card py-3 px-4 px-md-3">
-                                            <div class="d-flex flex-row justify-content-around">
-                                                <div class="img">
-                                                    <img src="{{ asset('images/e9f69d816ed8051c6004f6ae387ea466.png') }}"
-                                                        alt="" srcset="">
-                                                </div>
-                                                <div class="label-content pl-3 pl-md-2">
-                                                    <h5>Indomie Goreng Special</h5>
-                                                    <p>Indomie Goreng dengan toping bawang goreng, sosis, bakso dan
-                                                        telur</p>
-                                                </div>
-                                                <div class="harga">
-                                                    <h5>IDR 12.000</h5>
-                                                </div>
-                                            </div>
-                                            <div class="d-flex flex-column">
-                                                <div class="ml-auto">
-                                                    <button class="content-add pb-1 pt-1 px-3">Tambah</button>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <!-- Tambahkan elemen berikut di tempat yang sesuai dalam halaman Anda -->
-                    <div class="total-pesanan d-flex justify-content-center mb-2 pt-5 mr-3" style="display: none;">
-                        <button class="px-5 py-2">
-                            <p class="mt-1 mx-5 mb-1">1 ITEM : 12.000</p>
+                    <div class="total-pesanan d-flex justify-content-center mb-2 pt-5 mr-3">
+                        <button class="px-5 py-2" id="total-pesanan" style="display:none;">
+                            <p class="mt-1 mx-5 mb-1" id="total-item">1 ITEM : 12.000</p>
                         </button>
                     </div>
                 </div>
@@ -570,7 +372,7 @@
 @endsection
 
 @push('js')
-    <script>
+    <script defer>
         // autofocus saat modal dibuka
         $('body').on('shown.bs.modal', '#menuModal', function() {
             $('input:visible:enabled:first', this).focus();
@@ -618,39 +420,133 @@
         });
 
         // add menu to cart
+        // Inisialisasi objek pesanan
+        let pesanan = {};
+
+        // Fungsi untuk menampilkan atau menyembunyikan button totalItem
+        function toggleTotalItemButton() {
+            const totalPesananButton = document.querySelector('#total-pesanan');
+            if (Object.keys(pesanan).length > 0) {
+                totalPesananButton.style.display = 'block';
+            } else {
+                totalPesananButton.style.display = 'none';
+            }
+        }
+
+        // Fungsi untuk memuat pesanan dari localStorage
+        function loadPesanan() {
+            const pesananString = localStorage.getItem('pesanan');
+            if (pesananString) {
+                pesanan = JSON.parse(pesananString);
+                updatePesananInfo();
+                toggleTotalItemButton();
+            }
+        }
+
+        // Fungsi untuk menyimpan pesanan ke localStorage
+        function savePesanan() {
+            localStorage.setItem('pesanan', JSON.stringify(pesanan));
+            toggleTotalItemButton();
+        }
+
+        // Memuat pesanan saat halaman dimuat
         document.addEventListener("DOMContentLoaded", function() {
-            const contentAddButtons = document.querySelectorAll(".content-add");
+            loadPesanan();
+        });
 
-            contentAddButtons.forEach((button) => {
-                button.addEventListener("click", function() {
-                    // Ambil informasi menu dari elemen terkait
-                    const menuInfo = this.closest(".card").querySelector(".label-content h5")
-                        .innerText;
-                    const harga = this.closest(".card").querySelector(".harga h5").innerText;
+        // Fungsi untuk memperbarui informasi pesanan
+        function updatePesananInfo() {
+            const totalItemElement = document.querySelector('#total-item');
 
-                    // Buat objek data yang ingin Anda simpan
-                    const data = {
-                        menu: menuInfo,
-                        harga: harga,
-                    };
+            // Menghitung total item dan total harga dari pesanan
+            let totalItem = 0;
+            let totalHarga = 0;
 
-                    // Dapatkan data yang sudah ada di dalam browser storage
-                    const existingData = JSON.parse(localStorage.getItem("pesanan")) || [];
+            for (const meja in pesanan) {
+                for (const menuId in pesanan[meja].menu) {
+                    totalItem += pesanan[meja].menu[menuId].jumlah;
+                    totalHarga += pesanan[meja].menu[menuId].jumlah * pesanan[meja].menu[menuId].harga;
+                }
+            }
 
-                    // Tambahkan data baru ke dalam array
-                    existingData.push(data);
+            // Perbarui tampilan elemen total item dan total harga
+            totalItemElement.innerText = totalItem + " ITEM : " + totalHarga.toLocaleString();
 
-                    // Simpan kembali data ke dalam browser storage
-                    localStorage.setItem("pesanan", JSON.stringify(existingData));
+            // Simpan pesanan ke localStorage
+            savePesanan();
+        }
 
-                    // Tampilkan pesan sukses atau lakukan tindakan lain yang diinginkan
-                    alert("Menu ditambahkan ke pesanan!");
+        // Fungsi untuk menambahkan menu ke pesanan
+        function tambahMenu(menuId, menuNama, menuHarga, pemesan, meja) {
+            // Mengecek apakah pesanan untuk meja tersebut sudah ada
+            if (!pesanan[meja]) {
+                // Jika belum, inisialisasi pesanan dengan format yang diinginkan
+                pesanan[meja] = {
+                    pemesan: pemesan,
+                    menu: {}
+                };
+            }
 
-                    // Contoh lain: Update tampilan jumlah pesanan di header atau sidebar
-                    // const jumlahPesanan = existingData.length;
-                    // document.getElementById("jumlah-pesanan").innerText = jumlahPesanan;
-                });
-            });
+            // Mengecek apakah menu sudah ada di pesanan untuk meja tersebut
+            if (!pesanan[meja].menu[menuId]) {
+                // Jika belum, inisialisasi menu dengan format yang diinginkan
+                pesanan[meja].menu[menuId] = {
+                    nama: menuNama,
+                    harga: menuHarga,
+                    jumlah: 1
+                };
+            } else {
+                // Jika sudah ada, tingkatkan jumlahnya
+                pesanan[meja].menu[menuId].jumlah += 1;
+            }
+
+            // Perbarui informasi pesanan
+            updatePesananInfo();
+        }
+
+        // Fungsi untuk mengurangkan jumlah menu dalam pesanan
+        function kurangMenu(id) {
+            // Mengecek apakah menu sudah ada di pesanan
+            if (pesanan[id].menu.menuId == id) {
+                pesanan[id].menu.jumlah -= 1;
+
+                // Hapus menu jika jumlahnya kurang dari atau sama dengan 0
+                if (pesanan[id].menu.jumlah <= 0) {
+                    delete pesanan[id];
+                }
+            }
+
+            // Perbarui informasi pesanan
+            updatePesananInfo();
+        }
+
+        // Event listener untuk button tambah
+        document.addEventListener("click", function(event) {
+            if (event.target.classList.contains("content-add")) {
+                const menuCard = event.target.closest('.card');
+                const menuId = menuCard.getAttribute('data-menu-id');
+                const menuNama = menuCard.querySelector('.label-content h5').innerText;
+                const menuHargaString = menuCard.querySelector('.harga h5').innerText.replace('IDR ', '')
+                    .replace(
+                        '.', '');
+                const namaPemesan = document.querySelector('.modal-input').value;
+                const namaMeja = document.getElementById('meja-id').innerText;
+                const menuHarga = parseInt(menuHargaString);
+
+                // Panggil fungsi tambahMenu
+                tambahMenu(menuId, menuNama, menuHarga, namaPemesan, namaMeja);
+            }
+        });
+
+        // Event listener untuk button kurang
+        document.addEventListener("click", function(event) {
+            if (event.target.classList.contains("content-add") && event.target.innerHTML.includes("Minus")) {
+                const menuCard = event.target.closest('.card');
+                const menuId = menuCard.getAttribute('data-menu-id');
+
+                // Panggil fungsi kurangMenu
+                kurangMenu(menuId);
+            }
         });
     </script>
 @endpush
