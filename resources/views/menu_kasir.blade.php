@@ -196,9 +196,9 @@
                                                 </div>
                                                 <div class="ml-auto">
                                                     <button class="content-add pb-1 pt-1 px-2">
-                                                        <i class="fas fa-minus"></i>
+                                                        <i class="fas fa-minus minus"></i>
                                                         <small class="mx-2 qty-IndomieGorengSpecial"></small>
-                                                        <i class="fas fa-plus"></i>
+                                                        <i class="fas fa-plus plus plus plus plus"></i>
                                                     </button>
                                                 </div>
                                             </div>
@@ -233,9 +233,9 @@
                                                 </div>
                                                 <div class="ml-auto">
                                                     <button class="content-add pb-1 pt-1 px-2">
-                                                        <i class="fas fa-minus"></i>
+                                                        <i class="fas fa-minus minus"></i>
                                                         <small class="mx-2 qty-IndomieGoreng"></small>
-                                                        <i class="fas fa-plus"></i>
+                                                        <i class="fas fa-plus plus plus plus plus"></i>
                                                     </button>
                                                 </div>
                                             </div>
@@ -273,9 +273,9 @@
                                                 </div>
                                                 <div class="ml-auto">
                                                     <button class="content-add pb-1 pt-1 px-2">
-                                                        <i class="fas fa-minus"></i>
+                                                        <i class="fas fa-minus minus"></i>
                                                         <small class="mx-2 qty-IndomieSotoSpecial"></small>
-                                                        <i class="fas fa-plus"></i>
+                                                        <i class="fas fa-plus plus plus plus plus"></i>
                                                     </button>
                                                 </div>
                                             </div>
@@ -311,9 +311,9 @@
                                                 </div>
                                                 <div class="ml-auto">
                                                     <button class="content-add pb-1 pt-1 px-2">
-                                                        <i class="fas fa-minus"></i>
+                                                        <i class="fas fa-minus minus minus"></i>
                                                         <small class="mx-2 qty-IndomieSoto"></small>
-                                                        <i class="fas fa-plus"></i>
+                                                        <i class="fas fa-plus plus plus plus plus plus"></i>
                                                     </button>
                                                 </div>
                                             </div>
@@ -742,7 +742,6 @@
 
         // Fungsi untuk menambahkan menu ke pesanan
         function tambahMenu(menuId, menuNama, menuHarga, pemesan) {
-            console.log(mejaId);
             // Mengecek apakah pesanan untuk meja tersebut sudah ada
             if (!pesanan[mejaId]) {
                 // Jika belum, inisialisasi pesanan dengan format yang diinginkan
@@ -765,12 +764,13 @@
                 pesanan[mejaId].menu[menuId].jumlah += 1;
             }
 
+            loadMenu();
             // Perbarui informasi pesanan
             updatePesananInfo();
         }
 
         // Fungsi untuk mengurangkan jumlah menu dalam pesanan
-        function kurangMenu(menuId, mejaId) {
+        function kurangMenu(menuId) {
             // Mengecek apakah menu sudah ada di pesanan
             if (pesanan[mejaId].menu[menuId]) {
                 pesanan[mejaId].menu[menuId].jumlah -= 1;
@@ -781,13 +781,14 @@
                 }
             }
 
+            loadMenu();
             // Perbarui informasi pesanan
             updatePesananInfo();
         }
 
         // Event listener untuk button tambah
         document.addEventListener("click", function(event) {
-            if (event.target.classList.contains("content-add")) {
+            if (event.target.classList.contains("content-add") || event.target.classList.contains("plus")) {
                 const menuCard = event.target.closest('.card');
                 const menuId = menuCard.getAttribute('data-menu-id');
                 const menuNama = menuCard.querySelector('.label-content h5').innerText;
@@ -799,14 +800,12 @@
 
                 // Panggil fungsi tambahMenu
                 tambahMenu(menuId, menuNama, menuHarga, namaPemesan);
-            } else if (event.target.classList.contains("content-add") && event.target.innerHTML.includes(
-                    "Minus")) {
+            } else if (event.target.classList.contains("minus")) {
                 const menuCard = event.target.closest('.card');
                 const menuId = menuCard.getAttribute('data-menu-id');
-                const namaMeja = document.getElementById('meja-id').innerText;
 
                 // Panggil fungsi kurangMenu
-                kurangMenu(menuId, namaMeja);
+                kurangMenu(menuId);
             }
         });
     </script>

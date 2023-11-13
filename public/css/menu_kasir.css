@@ -238,11 +238,6 @@ input[type="search"]::placeholder {
     border-radius: 10px;
 }
 
-.content-add > i:hover {
-    background: white;
-    color: #0b672e;
-}
-
 .content-add > small {
     color: #0b672e;
     font-feature-settings: "clig" off, "liga" off;
