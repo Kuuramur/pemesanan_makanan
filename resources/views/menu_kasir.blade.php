@@ -129,7 +129,7 @@
                                             <p class="modal-text mb-2">Nama : </p>
                                         </div>
                                         <div class="test">
-                                            <input class="modal-input" type="text" autofocus>
+                                            <input class="modal-input" required type="text" autofocus>
                                         </div>
                                     </div>
                                 </div>
@@ -197,7 +197,7 @@
                                                 <div class="ml-auto">
                                                     <button class="content-add pb-1 pt-1 px-2">
                                                         <i class="fas fa-minus"></i>
-                                                        <small class="mx-2">2</small>
+                                                        <small class="mx-2 qty-IndomieGorengSpecial"></small>
                                                         <i class="fas fa-plus"></i>
                                                     </button>
                                                 </div>
@@ -234,7 +234,7 @@
                                                 <div class="ml-auto">
                                                     <button class="content-add pb-1 pt-1 px-2">
                                                         <i class="fas fa-minus"></i>
-                                                        <small class="mx-2">2</small>
+                                                        <small class="mx-2 qty-IndomieGoreng"></small>
                                                         <i class="fas fa-plus"></i>
                                                     </button>
                                                 </div>
@@ -274,7 +274,7 @@
                                                 <div class="ml-auto">
                                                     <button class="content-add pb-1 pt-1 px-2">
                                                         <i class="fas fa-minus"></i>
-                                                        <small class="mx-2">2</small>
+                                                        <small class="mx-2 qty-IndomieSotoSpecial"></small>
                                                         <i class="fas fa-plus"></i>
                                                     </button>
                                                 </div>
@@ -312,7 +312,7 @@
                                                 <div class="ml-auto">
                                                     <button class="content-add pb-1 pt-1 px-2">
                                                         <i class="fas fa-minus"></i>
-                                                        <small class="mx-2" id="qty-IndomieSoto"></small>
+                                                        <small class="mx-2 qty-IndomieSoto"></small>
                                                         <i class="fas fa-plus"></i>
                                                     </button>
                                                 </div>
@@ -461,26 +461,23 @@
             <div class="modal-content">
                 <div class="modal-body">
                     <div class="d-flex p-3 flex-column justify-content-center">
-                        <table class="table table-bordered">
-                            <thead>
-                                <tr>
-                                    <th scope="col">Item</th>
-                                    <th scope="col">Harga</th>
-                                    <th scope="col">QTY</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Nasi Goreng Spesial</td>
-                                    <td>IDR 12.000</td>
-                                    <td>1</td>
-                                </tr>
-                            </tbody>
-                        </table>
+                        <div class="table-fixed">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Item</th>
+                                        <th scope="col">Harga</th>
+                                        <th scope="col">QTY</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="data-pesanan">
+                                </tbody>
+                            </table>
+                        </div>
                         <p class="text-center qr-label pt-3">WARUNG PAJERO</p>
                         <img src="{{ asset('images/image 9.png') }}" class="mx-auto">
                         <p class="text-center qr-price pt-3">TOTAL IDR 17.000</p>
-                        <button class="btn-cetak mx-auto py-2 px-5">
+                        <button class="btn-cetak mx-auto py-2 px-5" onclick="clearStorage()">
                             <p class="mx-2 my-1">SELESAI DAN CETAK STRUK</p>
                         </button>
                     </div>
@@ -492,6 +489,10 @@
 
 @push('js')
     <script defer>
+        // Inisialisasi objek pesanan
+        let pesanan = {};
+        let mejaId;
+
         // autofocus saat modal menu dibuka
         $('body').on('shown.bs.modal', '#menuModal', function() {
             $('input:visible:enabled:first', this).focus();
@@ -499,9 +500,45 @@
             $("#meja").val("Meja : " + mejaId);
             toggleTotalItemButton();
             loadPesanan();
+            loadMenu();
         });
 
-        let mejaId;
+        function loadMenu() {
+            console.log(pesanan[mejaId]);
+            // Mengecek apakah pesanan untuk meja tersebut sudah ada
+            let dataCards = document.querySelectorAll('#data-card');
+            for (i = 0; i < dataCards.length; ++i) {
+                let dataCardId = dataCards[i].getAttribute('data-menu-id');
+                let btnTambah = document.querySelector(`.btn-tambah-${dataCardId}`);
+                let btnCatatan = document.querySelector(`.btn-catatan-${dataCardId}`);
+                let qtyPesanan = document.querySelector(`.qty-${dataCardId}`);
+                btnCatatan.setAttribute('style', 'display:none !important');
+                btnTambah.style.display = '';
+                qtyPesanan.innerHTML = '';
+                if (pesanan[mejaId]) {
+                    for (const menuId in pesanan[mejaId].menu) {
+                        const menu = menuId;
+                        if (menu == dataCardId) {
+                            console.log("a" + menu);
+                            qtyPesanan.innerHTML = pesanan[mejaId].menu[menuId].jumlah;
+                            btnTambah.setAttribute('style', 'display:none !important');
+                            btnCatatan.style.display = '';
+                        }
+                    }
+                }
+            };
+        }
+
+        function clearStorage() {
+            try {
+                localStorage.removeItem(`pesanan_${mejaId}`);
+                $("#menuModal").modal('hide');
+                $("#methodModal").modal('hide');
+                $("#cashlessModal").modal('hide');
+            } catch (err) {
+                console.log(err.message);
+            }
+        }
 
         // modal Method
         $('body').on('shown.bs.modal', '#methodModal', function() {
@@ -523,6 +560,7 @@
 
             // Mengecek actoin fungsi dipanggil untuk tampil dimana
             if (action.includes('method')) {
+                let totalHarga = 0;
 
                 // Mengecek apakah pesanan untuk meja tersebut sudah ada
                 if (pesanan[mejaId]) {
@@ -534,22 +572,41 @@
                     pemesan.innerHTML = pesanan[mejaId].pemesan;
 
                     pesananTersimpan.innerHTML = "";
+                    hargaTotal.innerHTML = "";
 
-                    let totalHarga = 0;
                     // Menampilkan detail menu
                     for (const menuId in pesanan[mejaId].menu) {
                         const menu = pesanan[mejaId].menu[menuId];
                         let harga = parseInt(menu.harga);
+                        let price = harga * menu.jumlah;
                         pesananTersimpan.innerHTML += `<div class='d-flex justify-content-between'>
                                 <p class='mt-3 mb-0 menu-pesanan'>${menu.jumlah}x ${menu.nama}</p>
-                                <p class='mt-3 mb-0 harga-pesanan'>IDR ${harga}</p>
+                                <p class='mt-3 mb-0 harga-pesanan'>IDR ${price}</p>
                             </div>`;
-                        totalHarga = totalHarga + harga;
+                        totalHarga = totalHarga + price;
                         hargaTotal.innerHTML = "Total : " + totalHarga;
                     }
                 }
             } else if (action.includes('cashless')) {
+                let totalHarga = 0;
+                let qrPrice = document.querySelector('.qr-price');
+                let dataPesanan = document.querySelector('#data-pesanan');
 
+                dataPesanan.innerHTML = "";
+
+                // Menampilkan detail menu
+                for (const menuId in pesanan[mejaId].menu) {
+                    const menu = pesanan[mejaId].menu[menuId];
+                    let harga = parseInt(menu.harga);
+                    let price = harga * menu.jumlah;
+                    dataPesanan.innerHTML += `<tr>
+                                    <td>${menu.nama}</td>
+                                    <td>IDR ${price}</td>
+                                    <td>${menu.jumlah}</td>
+                                </tr>`;
+                    totalHarga = totalHarga + price;
+                    qrPrice.innerHTML = "TOTAL IDR " + totalHarga;
+                }
             }
         }
 
@@ -623,8 +680,6 @@
         });
 
         // add menu to cart
-        // Inisialisasi objek pesanan
-        let pesanan = {};
 
         // Fungsi untuk menampilkan atau menyembunyikan button totalItem
         function toggleTotalItemButton() {

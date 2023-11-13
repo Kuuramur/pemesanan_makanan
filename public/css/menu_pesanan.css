@@ -1,0 +1,45 @@
+/* Daftar Pesanan CSS */
+.item-text-pesanan {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 66.667% */
+}
+
+.item-text-subPesanan {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 100% */
+}
+
+.content-btn {
+    color: #fff;
+    display: flex;
+    width: 126px;
+    height: 36px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    border-radius: 35px;
+    background: #066243;
+    color: #fff;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 160% */
+}
+
+@media (min-width: 576px) {
+    .dialog-modal {
+        max-width: 80%;
+    }
+}
