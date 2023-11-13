@@ -4,10 +4,10 @@
     </div>
     <div class="menu-sidebar mx-3">
         <ul>
-            <a href="">
+            <a href="/">
                 <li class="item-menu active-menu mb-2 p-2">Menu Utama</li>
             </a>
-            <a href="">
+            <a href="menu_pesanan">
                 <li class="item-menu p-2">Daftar Pesanan</li>
             </a>
         </ul>
