@@ -16,3 +16,6 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     return view('menu_kasir');
 });
+Route::get('/menu_pesanan', function () {
+    return view('menu_pesanan');
+});

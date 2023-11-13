@@ -107,3 +107,301 @@ li {
     font-weight: 500;
     line-height: 20px; /* 142.857% */
 }
+
+/* CONTENT */
+
+.content > p {
+    box-sizing: border-box;
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 44.444% */
+}
+
+.item-text {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 66.667% */
+}
+
+.item-info {
+    color: #066243;
+    text-align: right;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 100% */
+}
+
+.content-btn {
+    color: #fff;
+    display: flex;
+    width: 126px;
+    height: 36px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    border-radius: 35px;
+    background: #066243;
+    color: #fff;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 160% */
+}
+
+/* MODAL */
+.konten-modal {
+    border-radius: 20px;
+    min-height: 90vh;
+    max-height: 90vh;
+    border: none;
+}
+
+.modal-text {
+    width: max-content;
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 80% */
+}
+
+.modal-search {
+    border: none;
+    border-radius: 12px;
+    background: #d9d9d9;
+}
+
+input[type="search"] {
+    outline: none;
+    border: none;
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+}
+
+.modal-input,
+input[type="text"] {
+    width: 100%;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid black;
+    line-height: -10px;
+    vertical-align: bottom;
+    padding: 4px 0 0 0 !important;
+    color: #000;
+    padding-block: 0px;
+    padding-inline: 0px;
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+}
+
+.modal-search::placeholder,
+input[type="search"]::placeholder {
+    color: #6c6c6c;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+}
+
+.modal-menu {
+    background: #03764d;
+    border: none;
+}
+
+.modal-menu-item {
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    align-self: stretch;
+    color: #fff;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px; /* 114.286% */
+    border: none;
+}
+
+.modal-menu-item,
+.modal-menu-item > label {
+    cursor: pointer;
+}
+
+.modal-menu-item:hover {
+    background: #219c70;
+}
+
+.active-modal-menu {
+    background: #219c70;
+}
+
+.wrapper-modal {
+    overflow-y: auto;
+    max-height: 65vh;
+}
+
+.content-item > h3 {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 16px; /* 80% */
+}
+
+.card {
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    background: rgba(217, 217, 217, 0);
+    min-height: 100%;
+}
+
+.img {
+    max-width: 18%;
+    max-height: 18%;
+}
+
+.img > img {
+    border-radius: 5px;
+    object-fit: contain;
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.label-content {
+    width: 65%;
+}
+
+.label-content > h5 {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 114.286% */
+}
+
+.label-content > p {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 8px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 200% !important; /* 200% */
+}
+
+.harga > h5 {
+    color: #000;
+    text-align: right;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 133.333% */
+}
+
+.content-add {
+    border-radius: 13px;
+    border: 1px solid #03764d;
+    background: rgba(255, 255, 255, 0);
+    color: #0b672e;
+    text-align: center;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 8px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 16px; /* 200% */
+}
+
+.content-add:hover {
+    background: #0b672e;
+    color: #fff;
+}
+
+.total-pesanan {
+    bottom: 8vh;
+    position: sticky;
+    background-image: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0.1),
+        rgba(255, 255, 255)
+    );
+}
+
+.total-pesanan > button {
+    border: none;
+    border-radius: 10px;
+    background: #066243;
+    color: #fff;
+    text-align: center;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 114.286% */
+}
+
+/* Daftar Pesanan CSS */
+.item-text-pesanan {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 66.667% */
+}
+
+.item-text-subPesanan {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 100% */
+}
+
+.content-btn {
+    color: #fff;
+    display: flex;
+    width: 126px;
+    height: 36px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    border-radius: 35px;
+    background: #066243;
+    color: #fff;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 160% */
+}
+
+@media (min-width: 576px) {
+    .dialog-modal {
+        max-width: 80%;
+    }
+}
