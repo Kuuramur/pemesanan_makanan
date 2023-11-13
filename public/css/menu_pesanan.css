@@ -38,6 +38,108 @@
     line-height: 16px; /* 160% */
 }
 
+.btn-cetak {
+    border: none;
+    border-radius: 10px;
+    background: #066243;
+    color: #fff;
+    text-align: center;
+    font-feature-settings: "clig" off, "liga" off;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 16px; /* 114.286% */
+}
+
+.btn-cetak:hover,
+.total-pesanan > button:hover {
+    background: #219c70;
+}
+
+.konten-modal {
+    border-radius: 20px;
+    min-width: 90vh;
+    max-width: 90vh;
+    border: none;
+}
+
+
+table {
+    border-collapse: collapse;
+}
+
+table td,
+table th {
+    border-left: 1px solid #e8e8e8;
+    border-right: 1px solid #e8e8e8;
+}
+table tr:first-child th {
+    border-top: 0;
+}
+table tr:last-child td {
+    border-bottom: 0;
+}
+table tr td:first-child,
+table tr th:first-child {
+    border-left: 0;
+}
+table tr td:last-child,
+table tr th:last-child {
+    border-right: 0;
+}
+
+.table-fixed {
+    overflow-y: auto;
+    max-height: 42vh !important;
+}
+
+.table td,
+.table th {
+    border-top: none;
+}
+
+.table th {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 16px; /* 80% */
+}
+
+.table td {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px; /* 80% */
+}
+
+
+.item-info {
+    color: #066243;
+    text-align: right;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 100% */
+}
+
+.item-info-2 {
+    color: rgb(235, 35, 0);
+    text-align: right;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 100% */
+}
+
+
+
 @media (min-width: 576px) {
     .dialog-modal {
         max-width: 80%;
