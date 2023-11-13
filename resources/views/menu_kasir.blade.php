@@ -435,7 +435,7 @@
                             <div class="pesanan">
                             </div>
                         </div>
-                        <div class="d-flex justify-content-end pr-3">
+                        <div class="d-flex justify-content-end mr-4">
                             <p class="mt-3 mb-0 harga-total"></p>
                         </div>
                     </div>
@@ -444,11 +444,45 @@
                             <p>Pilih Metode Pembayaran</p>
                         </div>
                         <div class="d-flex justify-content-center pilih-metode">
-                            <button class="mx-4"><img src="{{ asset('images/money.png') }}"
-                                    class="py-3">Tunai</button>
-                            <button class="mx-4"><img src="{{ asset('images/mobile-pay.png') }}"
-                                    class="py-3">Cashless</button>
+                            <button class="mx-4" type="button" data-toggle="modal"><img
+                                    src="{{ asset('images/money.png') }}" class="py-3">Tunai</button>
+                            <button class="mx-4" type="button" data-toggle="modal" data-target="#cashlessModal"><img
+                                    src="{{ asset('images/mobile-pay.png') }}" class="py-3">Cashless</button>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    {{-- Method Pembayaran Cashless Modal --}}
+    <div class="modal fade" id="cashlessModal" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="d-flex p-3 flex-column justify-content-center">
+                        <table class="table table-bordered">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Item</th>
+                                    <th scope="col">Harga</th>
+                                    <th scope="col">QTY</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Nasi Goreng Spesial</td>
+                                    <td>IDR 12.000</td>
+                                    <td>1</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="text-center qr-label pt-3">WARUNG PAJERO</p>
+                        <img src="{{ asset('images/image 9.png') }}" class="mx-auto">
+                        <p class="text-center qr-price pt-3">TOTAL IDR 17.000</p>
+                        <button class="btn-cetak mx-auto py-2 px-5">
+                            <p class="mx-2 my-1">SELESAI DAN CETAK STRUK</p>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -476,35 +510,45 @@
                 .getFullYear();
             document.querySelector('#time').innerHTML = date.getHours() + ' : ' + date.getMinutes();
             document.querySelector('#mejaPesanan').innerHTML = mejaId.replace("Meja ", "");
-            tampilkanInformasiPesananTersimpan()
+            tampilkanInformasiPesananTersimpan('method')
+        });
+
+        // modal cashless
+        $('body').on('shown.bs.modal', '#cashlessModal', function() {
+            tampilkanInformasiPesananTersimpan('cashless');
         });
 
         // Fungsi untuk menampilkan informasi pesanan yang sudah tersimpan
-        function tampilkanInformasiPesananTersimpan() {
+        function tampilkanInformasiPesananTersimpan(action) {
 
-            // Mengecek apakah pesanan untuk meja tersebut sudah ada
-            if (pesanan[mejaId]) {
-                // Menampilkan informasi pesanan
-                let pesananTersimpan = document.querySelector('.pesanan');
-                let hargaTotal = document.querySelector('.harga-total');
-                let pemesan = document.querySelector('#pemesan');
+            // Mengecek actoin fungsi dipanggil untuk tampil dimana
+            if (action.includes('method')) {
+                // Mengecek apakah pesanan untuk meja tersebut sudah ada
+                if (pesanan[mejaId]) {
+                    // Menampilkan informasi pesanan
+                    let pesananTersimpan = document.querySelector('.pesanan');
+                    let hargaTotal = document.querySelector('.harga-total');
+                    let pemesan = document.querySelector('#pemesan');
 
-                pemesan.innerHTML = pesanan[mejaId].pemesan;
+                    pemesan.innerHTML = pesanan[mejaId].pemesan;
 
-                pesananTersimpan.innerHTML = "";
+                    pesananTersimpan.innerHTML = "";
 
-                let totalHarga = 0;
-                // Menampilkan detail menu
-                for (const menuId in pesanan[mejaId].menu) {
-                    const menu = pesanan[mejaId].menu[menuId];
-                    let harga = parseInt(menu.harga);
-                    pesananTersimpan.innerHTML += `<div class='d-flex justify-content-between'>
+                    let totalHarga = 0;
+                    // Menampilkan detail menu
+                    for (const menuId in pesanan[mejaId].menu) {
+                        const menu = pesanan[mejaId].menu[menuId];
+                        let harga = parseInt(menu.harga);
+                        pesananTersimpan.innerHTML += `<div class='d-flex justify-content-between pr-4'>
                                 <p class='mt-3 mb-0 menu-pesanan'>${menu.jumlah}x ${menu.nama}</p>
                                 <p class='mt-3 mb-0 harga-pesanan'>IDR ${harga}</p>
                             </div>`;
-                    totalHarga = totalHarga + harga;
-                    hargaTotal.innerHTML = "Total : " + totalHarga;
+                        totalHarga = totalHarga + harga;
+                        hargaTotal.innerHTML = "Total : " + totalHarga;
+                    }
                 }
+            } else if (action.includes('cashless')) {
+
             }
         }
 
