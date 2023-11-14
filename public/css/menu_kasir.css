@@ -88,6 +88,10 @@ input[type="search"] {
     font-weight: 400;
 }
 
+.btn-close {
+    cursor: pointer;
+}
+
 .modal-input,
 input[type="text"] {
     width: 100%;
@@ -151,7 +155,12 @@ input[type="search"]::placeholder {
 
 .wrapper-modal {
     overflow-y: auto;
-    max-height: 65vh;
+    min-height: calc(100vh - 38vh);
+    max-height: calc(100vh - 38vh);
+}
+
+.content-item {
+    border-radius: 20px;
 }
 
 .content-item > h3 {
@@ -214,7 +223,8 @@ input[type="search"]::placeholder {
     line-height: 16px; /* 133.333% */
 }
 
-.content-add {
+.content-add,
+.content-edit {
     border-radius: 13px;
     border: 1px solid #03764d;
     background: rgba(255, 255, 255, 0);
@@ -228,17 +238,20 @@ input[type="search"]::placeholder {
 }
 
 .content-add:hover,
-.content-add:hover > small {
+.content-add:hover > small,
+.content-edit:hover,
+.content-edit:hover > small {
     background: #0b672e;
     color: #fff;
 }
 
-.content-add > i {
+.content-add > i,
+.content-edit > i {
     padding: 2px 4px;
-    border-radius: 10px;
 }
 
-.content-add > small {
+.content-add > small,
+.content-edit > small {
     color: #0b672e;
     font-feature-settings: "clig" off, "liga" off;
     font-size: 10px;
@@ -248,11 +261,11 @@ input[type="search"]::placeholder {
 }
 
 .total-pesanan {
-    bottom: 8vh;
-    position: sticky;
+    bottom: 5vh;
+    position: relative;
     background-image: linear-gradient(
         to bottom,
-        rgba(255, 255, 255, 0.1),
+        rgba(255, 255, 255, 0.01),
         rgba(255, 255, 255)
     );
 }
@@ -370,6 +383,48 @@ input[type="search"]::placeholder {
     background: #eaeaea;
 }
 
+.tunai-label {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 16px; /* 80% */
+}
+
+.tunai-price,
+.tunai-change {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 100% */
+}
+
+.input-tunai {
+    background: #f2f2f2;
+    border: none;
+    outline: none;
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 100% */
+    text-align: right;
+}
+
+.tunai-cancel {
+    cursor: pointer;
+    position: relative;
+    left: 5vw;
+}
+
+.tunai-cancel:hover {
+    color: #6c6c6c;
+}
+
 .qr-label {
     color: #000;
     text-align: center;
@@ -435,6 +490,7 @@ table tr th:last-child {
 
 .table-fixed {
     overflow-y: auto;
+    min-height: 42vh !important;
     max-height: 42vh !important;
 }
 

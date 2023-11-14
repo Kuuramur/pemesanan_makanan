@@ -13,9 +13,13 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function () {
+Route::get('/kasir/menu_kasir', function () {
     return view('menu_kasir');
 });
-Route::get('/menu_pesanan', function () {
+Route::get('/kasir/menu_pesanan', function () {
     return view('menu_pesanan');
+});
+
+Route::get('pelanggan/menu_utama', function () {
+    return view('menu_utama');
 });

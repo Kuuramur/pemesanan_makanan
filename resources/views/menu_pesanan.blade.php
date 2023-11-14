@@ -10,51 +10,57 @@
     <div class="container-fluid no-padding">
         <div class="row mb-5">
             <div class="col-6 col-xl-3 col-lg-4 p-0 m-0 mb-4">
-                <div class="content-item bg-white rounded-lg pt-4 px-4 pb-3 mx-2 mr-3">
-                    <div class="d-flex justify-content-between px-1">
-                        <p class="item-text-pesanan" id="meja-id">Meja 2 A</p>
+                <div class="content-item bg-white pt-4 px-4 pb-3 mx-2 mr-3">
+                    <div class="d-flex justify-content-between px-1 mb-3">
+                        <p class="item-text-pesanan font-weight-bold" id="meja-id">Meja 2 A</p>
+                        <small class="item-info">Online</small>
                     </div>
                     <div class="d-flex justify-content-between px-1">
                         <p class="item-text-subPesanan">1x Ayam Goreng</p>
                         <small class="item-text-subPesanan">IDR 12.000</small>
                     </div>
                     <div class="d-flex justify-content-between px-1">
-                        <p class="item-text-subPesanan">1x Ayam Goreng </p>
+                        <p class="item-text-subPesanan">1x Ayam Gepuk </p>
                         <small class="item-text-subPesanan">IDR 12.000</small>
                     </div>
                     <div class="d-flex justify-content-end px-1">
-                        <p class="item-text-subPesanan font-weight-bold">Total: IDR 24.000</p>
+                        <p class="item-text-subPesanan font-weight-bold mt-3">Total: IDR 24.000</p>
                     </div>
-                    <button class="content-btn mt-5" id="selesaiModal1" type="button" data-id="Meja 1 A"
-                        data-toggle="modal" data-target="#selesaiModal">Selesaikan
-                        Pesanan</button>
+                    <small class="item-info d-flex justify-content-end" style="color: red;">Belum Bayar</small>
+                    <div class="d-flex justify-content-end "><button class="content-btn mt-5" id="selesaiModal1"
+                            type="button" data-id="Meja 1 A" data-toggle="modal" data-target="#selesaiModal">Selesaikan
+                            Pesanan</button></div>
+
                 </div>
             </div>
             <div class="col-6 col-xl-3 col-lg-4 p-0 m-0 mb-4">
-                <div class="content-item bg-white rounded-lg pt-4 px-4 pb-3 mx-2 mr-3">
-                    <div class="d-flex justify-content-between px-1">
-                        <p class="item-text-pesanan" id="meja-id">Meja 1 A</p>
+                <div class="content-item bg-white pt-4 px-4 pb-3 mx-2 mr-3">
+                    <div class="d-flex justify-content-between px-1 mb-3">
+                        <p class="item-text-pesanan font-weight-bold" id="meja-id">Meja 1 A</p>
+                        <small class="item-info-2" style="color: black;"> Offline</small>
                     </div>
                     <div class="d-flex justify-content-between px-1">
                         <p class="item-text-subPesanan">1x Nasi Goreng</p>
                         <small class="item-text-subPesanan">IDR 12.000</small>
                     </div>
                     <div class="d-flex justify-content-between px-1">
-                        <p class="item-text-subPesanan">1x Nasi Goreng </p>
+                        <p class="item-text-subPesanan">1x Nasi Rames </p>
                         <small class="item-text-subPesanan">IDR 12.000</small>
                     </div>
                     <div class="d-flex justify-content-end px-1">
-                        <p class="item-text-subPesanan font-weight-bold">Total: IDR 24.000</p>
+                        <p class="item-text-subPesanan font-weight-bold mt-3">Total: IDR 24.000</p>
                     </div>
+                    <small class="item-info d-flex justify-content-end" style="color: green;">Belum Bayar</small>
                     <div class="d-flex justify-content-end mt-5">
                         <button class="content-btn">Selesaikan Pesanan</button>
                     </div>
                 </div>
             </div>
             <div class="col-6 col-xl-3 col-lg-4 p-0 m-0 mb-4">
-                <div class="content-item bg-white rounded-lg pt-4 px-4 pb-3 mx-2 mr-3">
-                    <div class="d-flex justify-content-between px-1">
-                        <p class="item-text-pesanan" id="meja-id">Meja 3 C</p>
+                <div class="content-item bg-white pt-4 px-4 pb-3 mx-2 mr-3">
+                    <div class="d-flex justify-content-between px-1 mb-3">
+                        <p class="item-text-pesanan font-weight-bold" id="meja-id">Meja 3 C</p>
+                        <small class="item-info">Tersedia</small>
                     </div>
                     <div class="d-flex justify-content-between px-1">
                         <p class="item-text-subPesanan">1x Burung Goreng</p>
@@ -78,8 +84,9 @@
                         <small class="item-text-subPesanan">IDR 12.000</small>
                     </div>
                     <div class="d-flex justify-content-end px-1">
-                        <p class="item-text-subPesanan font-weight-bold">Total: IDR 24.000</p>
+                        <p class="item-text-subPesanan font-weight-bold mt-3">Total: IDR 24.000</p>
                     </div>
+                    <small class="item-info d-flex justify-content-end" style="color: green;">Belum Bayar</small>
                     <div class="d-flex justify-content-end mt-5">
                         <button class="content-btn">Selesaikan Pesanan</button>
                     </div>
@@ -92,29 +99,43 @@
     <div class="modal fade" id="selesaiModal" role="dialog" tabindex="-1" aria-labelledby="selesaiModalLabel"
         aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content">
+            <div class="modal-content konten-modal">
                 <div class="modal-header">
-                    <h5 class="modal-title" id="selesaiModalLabel">Selesaikan Pesanan?</h5>
+                    <h5 class="modal-title" id="selesaiModalLabel">Selesaikan Pesanan Meja 2 A?</h5>
                     <button type="button" class="close" data-dismiss="modal" aria-label="Close">
                         <span aria-hidden="true">&times;</span>
 
                 </div>
                 <div class="modal-body">
-                    <!-- Tambahkan elemen berikut di tempat yang sesuai dalam halaman Anda -->
-                    <div class="container-fluid no-padding">
-                        <div class="row mb-3">
-                            <div class="col-md-4 font-weight-bold">Meja 2 A</div>
+                    <div class="d-flex p-3 flex-column justify-content-center">
+                        <div class="table-fixed">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Item</th>
+                                        <th scope="col">Harga</th>
+                                        <th scope="col">QTY</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="data-pesanan">
+                                    <tr>
+                                        <td>Ayam Goreng</td>
+                                        <td>IDR 12.000</td>
+                                        <td>1</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Ayam Gepuk</td>
+                                        <td>IDR 12.000</td>
+                                        <td>1</td>
+                                    </tr>
+                                </tbody>
+                            </table>
                         </div>
-                        <div class="row mb-3">
-                            <div class="col-md-4">1x Ayam Goreng</div>
-                            <div class="col-md-4 ml-auto">IDR 12.000</div>
-                        </div>
+                        <p class="qr-price pt-3 ml-auto font-weight-bold" style="font-size: 20px;">TOTAL IDR 24.000</p>
+                        <button class="btn-cetak mx-auto py-2 px-5 mt-5" data-dismiss="modal" onclick="clearStorage()">
+                            <p class="mx-2 my-1">SELESAIKAN PESANAN</p>
+                        </button>
                     </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
-                    <button type="button" class="btn" style="background-color: #066243; color:white;">Selesaikan
-                        Pesanan</button>
                 </div>
             </div>
         </div>

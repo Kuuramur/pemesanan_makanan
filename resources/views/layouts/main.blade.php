@@ -16,25 +16,43 @@
 </head>
 
 <body>
-    <div class="container-fluid no-padding">
-        <div class="row">
-            <div class="col-lg-2 col-3 p-0 m-0">
-                <!-- Sidebar Container -->
-                @include('layouts.sidebar')
-            </div>
-            <div class="col-lg-10 col-9 p-0 m-0">
-                <div class="content pt-5 pl-4 pl-lg-5">
-                    @yield('content')
+    @if (request()->is('kasir/*'))
+        <div class="container-fluid no-padding">
+            <div class="row">
+                <div class="col-lg-2 col-3 p-0 m-0">
+                    <!-- Sidebar Container -->
+                    @include('layouts.sidebar')
+                </div>
+                <div class="col-lg-10 col-9 p-0 m-0 pt-4 px-2">
+                    <div class="content pt-5 pl-4 pl-lg-5 bg-white">
+                        @yield('content')
+                    </div>
                 </div>
             </div>
         </div>
-        <!-- Navbar -->
-        @include('layouts.header')
-    </div>
+    @endif
 
-    <footer class="main-footer text-center">
+
+    @if (request()->is('pelanggan/*'))
+        <div class="container-fluid no-padding">
+            <div class="row">
+                <div class="col-lg-2 col-3 p-0 m-0">
+                    <!-- Sidebar Container -->
+                    @include('layouts.sidebar')
+                </div>
+                <div class="col-lg-10 col-9 p-0 m-0 pt-4 px-2">
+                    <div class="content pt-5 pl-4 pl-lg-5">
+                        @yield('content')
+                    </div>
+                </div>
+            </div>
+        </div>
+    @endif
+
+
+    {{-- <footer class="main-footer text-center">
         Copyright &copy; {{ date('Y') }}
-    </footer>
+    </footer> --}}
 
     <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
         integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous">

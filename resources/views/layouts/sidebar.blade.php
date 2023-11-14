@@ -1,14 +1,16 @@
 <aside class="sidebar">
-    <div class="header-sidebar py-4 px-3 mb-5">
+    <div class="header-sidebar pt-5 px-4 mb-5">
         <p>Warung Pajero</p>
     </div>
     <div class="menu-sidebar mx-3">
         <ul>
-            <a href="/">
-                <li class="item-menu active-menu mb-2 p-2">Menu Utama</li>
+            <a href="menu_kasir">
+                <li class="item-menu {{ request()->is('kasir/menu_kasir') ? 'active-menu' : '' }} mb-2 p-2">Menu Utama
+                </li>
             </a>
             <a href="menu_pesanan">
-                <li class="item-menu p-2">Daftar Pesanan</li>
+                <li class="item-menu {{ request()->is('kasir/menu_pesanan') ? 'active-menu' : '' }} p-2">Daftar Pesanan
+                </li>
             </a>
         </ul>
     </div>

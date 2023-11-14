@@ -1,44 +1,8 @@
-@if ($flash = session('success'))
-    <div class="alert alert-success alert-dismissible fade show" role="alert">
-        {{ $flash }}
-        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
-            <span aria-hidden="true">&times;</span>
-        </button>
+{{-- @if ($flash = session('success')) --}}
+<div class="d-flex justify-content-center">
+    <div class="alert alert-dismissible fade position-absolute py-3" role="alert">
+        <small class="ml-4"><b>Pesanan Baru Diterima 🍜</b></small>
+        <small class="ml-4"><b>Meja 1 A</b></small>
     </div>
-@endif
-
-@if ($flash = session('info'))
-    <div class="alert alert-info alert-dismissible fade show" role="alert">
-        {{ $flash }}
-        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
-            <span aria-hidden="true">&times;</span>
-        </button>
-    </div>
-@endif
-
-@if ($flash = session('warning'))
-    <div class="alert alert-warning alert-dismissible fade show" role="alert">
-        {{ $flash }}
-        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
-            <span aria-hidden="true">&times;</span>
-        </button>
-    </div>
-@endif
-
-@if ($flash = session('error'))
-    <div class="alert alert-danger alert-dismissible fade show" role="alert">
-        {{ $flash }}
-        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
-            <span aria-hidden="true">&times;</span>
-        </button>
-    </div>
-@endif
-
-@if ($flash = session('danger'))
-    <div class="alert alert-danger alert-dismissible fade show" role="alert">
-        {{ $flash }}
-        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
-            <span aria-hidden="true">&times;</span>
-        </button>
-    </div>
-@endif
+</div>
+{{-- @endif --}}
