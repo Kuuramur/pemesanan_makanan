@@ -23,3 +23,18 @@ Route::get('/kasir/menu_pesanan', function () {
 Route::get('pelanggan/menu_utama', function () {
     return view('menu_utama');
 });
+
+Route::get('pelanggan/keranjang', function () {
+    return view('keranjang');
+});
+
+Route::get('pelanggan/cashless', function () {
+    return view('pembayaran-cashless');
+});
+
+Route::get('pelanggan/struk', function () {
+    return view('struk');
+});
+Route::get('pelanggan/pembayaran-berhasil', function () {
+    return view('pembayaran-berhasil');
+});

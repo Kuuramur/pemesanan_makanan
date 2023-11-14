@@ -50,7 +50,7 @@
                     <div class="d-flex justify-content-end px-1">
                         <p class="item-text-subPesanan font-weight-bold mt-3">Total: IDR 24.000</p>
                     </div>
-                    <small class="item-info d-flex justify-content-end" style="color: green;">Belum Bayar</small>
+                    <small class="item-info d-flex justify-content-end" style="color: green;">Sudah Bayar</small>
                     <div class="d-flex justify-content-end mt-5">
                         <button class="content-btn">Selesaikan Pesanan</button>
                     </div>
@@ -86,7 +86,7 @@
                     <div class="d-flex justify-content-end px-1">
                         <p class="item-text-subPesanan font-weight-bold mt-3">Total: IDR 24.000</p>
                     </div>
-                    <small class="item-info d-flex justify-content-end" style="color: green;">Belum Bayar</small>
+                    <small class="item-info d-flex justify-content-end" style="color: green;">Sudah Bayar</small>
                     <div class="d-flex justify-content-end mt-5">
                         <button class="content-btn">Selesaikan Pesanan</button>
                     </div>
