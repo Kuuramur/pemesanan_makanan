@@ -1,3 +1,9 @@
+/* ROOT */
+body {
+    min-height: 100vh;
+    background-color: #03764d;
+}
+
 /* CONTENT */
 
 .content > p {
@@ -55,6 +61,7 @@
 }
 
 /* MODAL */
+
 .modal-content {
     border-radius: 20px;
     min-height: 90vh;
@@ -415,13 +422,16 @@ input[type="search"]::placeholder {
     text-align: right;
 }
 
+.cashless-cancel,
 .tunai-cancel {
+    padding-top: 6px;
     cursor: pointer;
-    position: relative;
-    left: 5vw;
+    position: absolute;
+    left: 45vw;
 }
 
-.tunai-cancel:hover {
+.tunai-cancel:hover,
+.cashless-cancel:hover {
     color: #6c6c6c;
 }
 

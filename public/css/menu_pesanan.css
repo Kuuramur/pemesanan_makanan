@@ -1,3 +1,9 @@
+/* ROOT */
+body {
+    min-height: 100vh;
+    background-color: #03764d;
+}
+
 /* Daftar Pesanan CSS */
 
 .content > p {

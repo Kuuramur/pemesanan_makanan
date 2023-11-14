@@ -1,0 +1,93 @@
+/* ROOT */
+body {
+    min-height: 100vh;
+    background-color: #fff;
+}
+
+/* CONTENT */
+
+.menu-opsi {
+    cursor: pointer;
+    text-align: center;
+    background: #03764d;
+    color: #fff;
+    text-align: center;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px; /* 114.286% */
+}
+
+.menu-opsi > p:hover {
+    background: #219c70;
+}
+
+.active {
+    background: #219c70;
+}
+
+.search > input,
+.search > input::placeholder {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 114.286% */
+}
+
+.search > input::placeholder {
+    color: #00000086;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.search > input {
+    border-radius: 10px;
+    border: 1px solid #00000086;
+    /* opacity: 0.5; */
+    background: #fff;
+    width: 100%;
+}
+
+.search > input[type="search"]:focus {
+    outline: none;
+}
+
+.label-menu {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 16px; /* 114.286% */
+}
+
+.img-preview {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.img-preview > img {
+    border-radius: 5px;
+    max-width: 100%;
+}
+
+.label-submenu {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 114.286% */
+}
+
+.desc-submenu {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 8px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px; /* 200% */
+}

@@ -34,19 +34,10 @@
 
 
     @if (request()->is('pelanggan/*'))
-        <div class="container-fluid no-padding">
-            <div class="row">
-                <div class="col-lg-2 col-3 p-0 m-0">
-                    <!-- Sidebar Container -->
-                    @include('layouts.sidebar')
-                </div>
-                <div class="col-lg-10 col-9 p-0 m-0 pt-4 px-2">
-                    <div class="content pt-5 pl-4 pl-lg-5">
-                        @yield('content')
-                    </div>
-                </div>
-            </div>
-        </div>
+        <!-- Header Container -->
+        @include('layouts.header')
+
+        @yield('content')
     @endif
 
 

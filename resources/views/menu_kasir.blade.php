@@ -101,7 +101,7 @@
                 </div>
             </div>
             <div class="col-6 col-xl-3 col-lg-4 p-0 m-0 mb-4">
-                <div class="content-item bg-white pt-4 px-4 pb-3 mx-2 mr-3">
+                <div class="content-item bg-white pt-4 px-4 pb-3 mx-2 mr-3 flex">
                     <div class="d-flex justify-content-between px-1">
                         <p class="item-text" id="meja-id">Meja 4 B</p>
                         <small class="item-info">Tersedia</small>
@@ -787,10 +787,10 @@
                             <p class="tunai-change pt-1"></p>
                         </div>
                         <div class="mx-auto mt-auto">
-                            <button class="btn-cetak mx-auto py-2 px-5 mt-5" onclick="clearStorage('tunai')">
+                            <button class="btn-cetak mx-auto py-2 px-2 px-xl-5 mt-5" onclick="clearStorage('tunai')">
                                 <p class="mx-2 my-1">SELESAI DAN CETAK STRUK</p>
                             </button>
-                            <label class="tunai-cancel" data-dismiss="modal"><u>Cancel</u></label>
+                            <label class="tunai-cancel mt-5" data-dismiss="modal"><u>Cancel</u></label>
                         </div>
                     </div>
                 </div>
@@ -820,9 +820,12 @@
                         <p class="text-center qr-label pt-3">WARUNG PAJERO</p>
                         <img src="{{ asset('images/image 9.png') }}" class="mx-auto">
                         <p class="text-center qr-price pt-3"></p>
-                        <button class="btn-cetak mx-auto py-2 px-5" onclick="clearStorage('cashless')">
-                            <p class="mx-2 my-1">SELESAI DAN CETAK STRUK</p>
-                        </button>
+                        <div class="mx-auto mt-auto">
+                            <button class="btn-cetak mx-auto py-2 px-2 px-xl-5" onclick="clearStorage('cashless')">
+                                <p class="mx-2 my-1">SELESAI DAN CETAK STRUK</p>
+                            </button>
+                            <label class="cashless-cancel" data-dismiss="modal"><u>Cancel</u></label>
+                        </div>
                     </div>
                 </div>
             </div>
