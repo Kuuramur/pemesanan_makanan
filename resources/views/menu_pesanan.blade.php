@@ -94,6 +94,7 @@
             </div>
         </div>
     </div>
+    </div>
 
     <!-- Modal -->
     <div class="modal fade" id="selesaiModal" role="dialog" tabindex="-1" aria-labelledby="selesaiModalLabel"
@@ -139,6 +140,7 @@
                 </div>
             </div>
         </div>
+    </div>
     </div>
 @endsection
 
