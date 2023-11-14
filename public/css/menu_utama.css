@@ -5,7 +5,9 @@ body {
 }
 
 /* CONTENT */
-
+.menu-item {
+    border-bottom: 1px solid #e8e8e8;
+}
 .menu-opsi {
     cursor: pointer;
     text-align: center;
@@ -90,4 +92,102 @@ body {
     font-style: normal;
     font-weight: 400;
     line-height: 16px; /* 200% */
+}
+
+.price {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 133.333% */
+}
+
+.tambah-menu {
+    border-radius: 13px;
+    border: 1px solid #03764d;
+    background: rgba(255, 255, 255, 0);
+    color: #0b672e;
+    text-align: center;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 8px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 16px; /* 200% */
+}
+
+.edit-menu {
+    text-align: center;
+    border: none;
+    border-radius: 13px;
+    background-color: #0b672e;
+    color: #fff;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px; /* 160% */
+}
+
+.tambah-menu:hover {
+    background-color: #0b672e;
+    color: #fff;
+}
+
+.cart {
+    background-image: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0.05),
+        rgba(255, 255, 255)
+    );
+}
+
+.cart > button {
+    border: none;
+    bottom: 3vh;
+    border-radius: 35px;
+    background: #03764d;
+    color: var(--White, #fff);
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 16px; /* 114.286% */
+    text-transform: uppercase;
+}
+
+.modal.fade .modal-dialog {
+    transition: height 0.3s !important;
+    transition: -webkit-transform 0.3s ease-out;
+    transition: transform 0.3s ease-out;
+    transition: transform 0.3s ease-out, -webkit-transform 0.3s ease-out;
+    -webkit-transform: none;
+    transform: none;
+}
+
+.modal-dialog {
+    position: fixed;
+    top: auto;
+    right: auto;
+    left: auto;
+    bottom: 0;
+    margin: 0;
+}
+
+.modal-content {
+    border-radius: 16px 16px 0px 0px;
+    background: #fff;
+}
+
+.catatan-label {
+    color: #000;
+    font-feature-settings: "clig" off, "liga" off;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px; /* 160% */
+}
+
+textarea {
+    width: 100%;
 }

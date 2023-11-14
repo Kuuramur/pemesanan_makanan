@@ -799,7 +799,8 @@
     </div>
 
     {{-- Method Pembayaran Cashless Modal --}}
-    <div class="modal fade" id="cashlessModal" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal fade" id="cashlessModal" tabindex="-1" role="dialog" aria-hidden="true" data-backdrop="static"
+        data-keyboard="false">
         <div class="modal-dialog modal-lg" role="document">
             <div class="modal-content">
                 <div class="modal-body">
@@ -834,7 +835,6 @@
 @endsection
 
 @push('js')
-    <script src="{{ asset('js/alert.js') }}"></script>
     <script defer>
         // Inisialisasi objek pesanan
         let pesanan = {};
