@@ -26,7 +26,7 @@
                     <div class="d-flex justify-content-end px-1">
                         <p class="item-text-subPesanan font-weight-bold mt-3">Total: IDR 24.000</p>
                     </div>
-                    <small class="item-info d-flex justify-content-end" style="color: red;">Belum Bayar</small>
+                    <small class="item-info d-flex justify-content-end" style="color: green;">Bayar</small>
                     <div class="d-flex justify-content-end "><button class="content-btn mt-5" id="selesaiModal1"
                             type="button" data-id="Meja 1 A" data-toggle="modal" data-target="#selesaiModal">Selesaikan
                             Pesanan</button></div>
@@ -50,7 +50,7 @@
                     <div class="d-flex justify-content-end px-1">
                         <p class="item-text-subPesanan font-weight-bold mt-3">Total: IDR 24.000</p>
                     </div>
-                    <small class="item-info d-flex justify-content-end" style="color: green;">Sudah Bayar</small>
+                    <small class="item-info d-flex justify-content-end" style="color: red;">Belum Bayar</small>
                     <div class="d-flex justify-content-end mt-5">
                         <button class="content-btn">Selesaikan Pesanan</button>
                     </div>
@@ -67,8 +67,8 @@
                         <small class="item-text-subPesanan">IDR 12.000</small>
                     </div>
                     <div class="d-flex justify-content-between px-1">
-                        <p class="item-text-subPesanan">1x Ayam Goreng </p>
-                        <small class="item-text-subPesanan">IDR 12.000</small>
+                        <p class="item-text-subPesanan">2x Ayam Goreng </p>
+                        <small class="item-text-subPesanan">IDR 24.000</small>
                     </div>
                     <div class="d-flex justify-content-between px-1">
                         <p class="item-text-subPesanan">2x Ayam Geprek </p>
@@ -78,13 +78,8 @@
                         <p class="item-text-subPesanan">1x Mie Goreng </p>
                         <small class="item-text-subPesanan">IDR 12.000</small>
                     </div>
-
-                    <div class="d-flex justify-content-between px-1">
-                        <p class="item-text-subPesanan">1x Ayam Goreng </p>
-                        <small class="item-text-subPesanan">IDR 12.000</small>
-                    </div>
                     <div class="d-flex justify-content-end px-1">
-                        <p class="item-text-subPesanan font-weight-bold mt-3">Total: IDR 24.000</p>
+                        <p class="item-text-subPesanan font-weight-bold mt-3">Total: IDR 60 .000</p>
                     </div>
                     <small class="item-info d-flex justify-content-end" style="color: green;">Sudah Bayar</small>
                     <div class="d-flex justify-content-end mt-5">
