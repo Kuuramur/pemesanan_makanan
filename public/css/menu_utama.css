@@ -5,6 +5,16 @@ body {
 }
 
 /* CONTENT */
+.img-banner {
+    width: 100%;
+    height: 130px;
+}
+
+.img-banner > img {
+    max-height: 100%;
+    width: 100%;
+}
+
 .menu-item {
     border-bottom: 1px solid #e8e8e8;
 }
@@ -154,29 +164,6 @@ body {
     font-weight: 600;
     line-height: 16px; /* 114.286% */
     text-transform: uppercase;
-}
-
-.modal.fade .modal-dialog {
-    transition: height 0.3s !important;
-    transition: -webkit-transform 0.3s ease-out;
-    transition: transform 0.3s ease-out;
-    transition: transform 0.3s ease-out, -webkit-transform 0.3s ease-out;
-    -webkit-transform: none;
-    transform: none;
-}
-
-.modal-dialog {
-    position: fixed;
-    top: auto;
-    right: auto;
-    left: auto;
-    bottom: 0;
-    margin: 0;
-}
-
-.modal-content {
-    border-radius: 16px 16px 0px 0px;
-    background: #fff;
 }
 
 .catatan-label {

@@ -836,6 +836,7 @@
 
 @push('js')
     <script defer>
+        showAlert();
         // Inisialisasi objek pesanan
         let pesanan = {};
         let mejaId;

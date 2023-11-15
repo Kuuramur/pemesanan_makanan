@@ -156,7 +156,31 @@ body {
     line-height: 7px;
 }
 
+.modal.fade .modal-dialog {
+    transition: height 0.5s !important;
+    transition: -webkit-transform 0.3s ease-out;
+    transition: transform 0.3s ease-out;
+    transition: transform 0.3s ease-out, -webkit-transform 0.3s ease-out;
+    -webkit-transform: none;
+    transform: none;
+}
+
+.modal-dialog {
+    position: fixed;
+    top: auto;
+    right: auto;
+    left: auto;
+    bottom: 0;
+    margin: 0;
+}
+
+.modal-content {
+    border-radius: 16px 16px 0px 0px;
+    background: #fff;
+}
+
 .metode-pembayaran {
+    outline: none;
     width: 100%;
     border-radius: 35px;
     background-color: #03764d;
@@ -167,26 +191,32 @@ body {
     font-style: normal;
     margin: 21px 14px;
 }
+
+.metode-pembayaran:focus,
+.btn-pembayaran:focus {
+    outline: none !important;
+    box-shadow: none;
+}
+
 .total-pesanan {
     position: absolute;
-    left:0;
+    left: 0;
     right: 0;
     bottom: 0;
 }
 
-
 /* CSS CASHLESS */
-.item-teks-subPesanan{
+.item-teks-subPesanan {
     color: #000;
-font-feature-settings: 'clig' off, 'liga' off;
-font-family: Poppins;
-font-size: 14px;
-font-style: normal;
-font-weight: 400;
-line-height: 20px; /* 142.857% */
+    font-feature-settings: "clig" off, "liga" off;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px; /* 142.857% */
 }
 
-.kotak-logo{
+.kotak-logo {
     width: 79.582px;
     height: 79.582px;
     flex-shrink: 0;
@@ -202,28 +232,28 @@ line-height: 20px; /* 142.857% */
 
 .kotak-logo img {
     width: 57px;
-height: 30px;
-flex-shrink: 0;
+    height: 30px;
+    flex-shrink: 0;
 }
 
 .qr {
     display: flex;
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
 
 .qr img {
     width: 166px;
-height: 167px;
-flex-shrink: 0;
+    height: 167px;
+    flex-shrink: 0;
 }
 
 .konten-modal {
     display: flex;
     flex-direction: column;
     /* align-items: center; */
-    justify-content: center; 
+    justify-content: center;
     text-align: center;
 }
 .isi-modal {

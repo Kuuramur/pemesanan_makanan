@@ -6,6 +6,11 @@
 
 @section('content')
     <div class="container-fluid no-padding">
+        <div class="row">
+            <div class="img-banner">
+                <img src="{{ asset('images/866b73c72fd6da560ccfb94638b2d4d0.png') }}" alt="" srcset="">
+            </div>
+        </div>
         <div class="row sticky-top">
             <div class="col-4 menu-opsi">
                 <p data-target="makanan" class="m-0 py-3 active">Makanan</p>
@@ -48,11 +53,10 @@
                 </div>
                 <div class="col-12 mt-1">
                     <div class="d-flex justify-content-end">
-                        <button class="tambah-menu px-3 py-1" type="button" data-toggle="modal"
-                            data-target="#menuModal">Tambah</button>
-                        <button class="edit-menu px-2 pt-1 pb-1" style="display: none;">
+                        {{-- <button class="tambah-menu px-3 py-1" type="button">Tambah</button> --}}
+                        <button class="edit-menu px-2 pt-1 pb-1">
                             <i class="fas fa-plus plus"></i>
-                            <span class="mx-3 qty-Cireng">1</span>
+                            <span class="mx-3 qty-Cireng">2</span>
                             <i class="fas fa-minus minus"></i>
                         </button>
                     </div>
@@ -163,7 +167,8 @@
                 <div class="col-6 p-0">
                     <div>
                         <p class="label-submenu mb-1 pr-1">Indomie Goreng Spesial</p>
-                        <p class="desc-submenu mb-0 pr-1">Indomie Goreng dengan toping bawang goreng, sosis, bakso dan telur
+                        <p class="desc-submenu mb-0 pr-1">Indomie Goreng dengan toping bawang goreng, sosis, bakso dan
+                            telur
                         </p>
                     </div>
                 </div>
@@ -254,12 +259,12 @@
     </div>
 
     <div class="cart d-flex justify-content-center pb-2 fixed-bottom">
-        <button class="py-2 px-5 mt-5">2
-            ITEM : 12.000</button>
+        <button class="py-2 px-5 mt-5"><a class="text-decoration-none text-light" href="keranjang">2
+                ITEM : 12.000</a></button>
     </div>
 
     {{-- Modal Add Menu --}}
-    <div class="modal fade" id="menuModal" tabindex="-1" role="dialog" aria-hidden="true" data-backdrop="static"
+    {{-- <div class="modal fade" id="menuModal" tabindex="-1" role="dialog" aria-hidden="true" data-backdrop="static"
         data-keyboard="false">
         <div class="modal-dialog modal-lg" role="document">
             <div class="modal-content">
@@ -307,7 +312,7 @@
                 </div>
             </div>
         </div>
-    </div>
+    </div> --}}
 @endsection
 
 @push('js')
